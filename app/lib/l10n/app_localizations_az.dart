@@ -2127,4 +2127,55 @@ class AppLocalizationsAz extends AppLocalizations {
 
   @override
   String get resetSettingsDone => 'Ayarlar sıfırlandı';
+
+  @override
+  String get aboutTagline => 'Müstəqil VPN tətbiqi';
+
+  @override
+  String get aboutIntroTitle => 'NOVA haqqında';
+
+  @override
+  String get aboutIntroBody => 'NOVA VPN sadə, sürətli və etibarlı bağlantı təcrübəsi üçün hazırlanmış müstəqil VPN tətbiqidir. NOVA-ya məxsus interfeys, müasir dizayn, işıqlı və qaranlıq temaların dəstəyi və bağlantı idarəetmə alətləri VPN xidmətindən istifadəni asanlaşdırır.';
+
+  @override
+  String get aboutFeaturesTitle => 'Əsas imkanlar';
+
+  @override
+  String get aboutFeatureSimple => 'Sadə kurulum və VPN bağlantısının rahat idarə edilməsi';
+
+  @override
+  String get aboutFeatureReliable => 'Gündəlik istifadə üçün sabit və etibarlı bağlantı təcrübəsi';
+
+  @override
+  String get aboutFeatureThemes => 'İşıqlı və qaranlıq temalar, telefon və kompüter üçün cavabverən dizayn';
+
+  @override
+  String get aboutFeatureControls => 'Bağlantı, hesab və parametrləri idarə etmək üçün alətlər';
+
+  @override
+  String get aboutTechnologyTitle => 'İstifadə olunan texnologiyalar';
+
+  @override
+  String get aboutTechnologyBody => 'Cari versiyada bağlantı infrastrukturu Mozilla xidməti və Fastly şəbəkəsi əsasında qurulub, daxil olma Firefox Account vasitəsilə həyata keçirilir.';
+
+  @override
+  String get aboutOpenSourceBody => 'NOVA həmçinin digər açıq mənbə layihələrinin texnologiyalarından və komponentlərindən istifadə edir; onların müəllifləri və hüquqi bildirişləri qorunub saxlanılır.';
+
+  @override
+  String get aboutPrivacyTitle => 'Məxfilik və şəffaflıq';
+
+  @override
+  String get aboutPrivacyBody => 'NOVA VPN Mozilla-nın rəsmi məhsulu deyil və Mozilla ilə heç bir əlaqəsi və ya rəsmi təsdiqi yoxdur. Mozilla, Fastly və Firefox Account-dan istifadə onların xidmət təminatçılarının şərt və siyasətlərinə tabedir.';
+
+  @override
+  String get aboutPrivacyNote => 'NOVA VPN tam anonimliyin, məlumat qeydinin olmamasının və ya 100% təhlükəsizliyin zəmanətini vermir.';
+
+  @override
+  String get aboutDeveloperTitle => 'Hazırlayan və versiya';
+
+  @override
+  String get aboutDeveloperLabel => 'Hazırlayan';
+
+  @override
+  String get aboutLicenseLabel => 'Lisenziya';
 }

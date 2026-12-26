@@ -602,5 +602,22 @@
   "resetSettings": "Beállítások visszaállítása",
   "resetSettingsText": "Biztosan vissza szeretne térni az alapértelmezett beállításokhoz?",
   "reset": "Visszaállítás",
-  "resetSettingsDone": "A beállítások visszaálltak"
+  "resetSettingsDone": "A beállítások visszaálltak",
+  "aboutTagline": "Független VPN-kliens",
+  "aboutIntroTitle": "A NOVA-ról",
+  "aboutIntroBody": "A NOVA VPN egy független VPN-kliens, amely egyszerű, gyors és megbízható kapcsolódási élményt nyújt. A NOVA egyedi felülete, modern dizajnja, világos és sötét témája, valamint kapcsolódáskezelő eszközei egyszerűbbé teszik a VPN-szolgáltatás használatát.",
+  "aboutFeaturesTitle": "Fő funkciók",
+  "aboutFeatureSimple": "Egyszerű beállítás és áttekinthető VPN-kapcsolatkezelés",
+  "aboutFeatureReliable": "Stabil és megbízható élmény a mindennapi használathoz",
+  "aboutFeatureThemes": "Világos és sötét téma, reszponzív telefon- és asztali elrendezéssel",
+  "aboutFeatureControls": "Eszközök a kapcsolatok, fiókok és beállítások kezeléséhez",
+  "aboutTechnologyTitle": "Használt technológiák",
+  "aboutTechnologyBody": "A jelenlegi verzióban a kapcsolat infrastruktúrája a Mozilla szolgáltatáson és a Fastly hálózaton alapul, a bejelentkezés pedig Firefox Accounttal történik.",
+  "aboutOpenSourceBody": "A NOVA más nyílt forráskódú projektek technológiáit és komponenseit is használja; nevüket és jogi értesítéseiket megőrzi.",
+  "aboutPrivacyTitle": "Adatvédelem és átláthatóság",
+  "aboutPrivacyBody": "A NOVA VPN nem hivatalos Mozilla-termék, és nincs kapcsolata vagy hivatalos jóváhagyása a Mozillától. A Mozilla, a Fastly és a Firefox Account használata a szolgáltatók feltételeinek és szabályzatainak megfelelően történik.",
+  "aboutPrivacyNote": "A NOVA VPN nem ígér teljes anonimitást, adatok naplózásának hiányát vagy 100%-os biztonságot.",
+  "aboutDeveloperTitle": "Fejlesztő és verzió",
+  "aboutDeveloperLabel": "Fejlesztő",
+  "aboutLicenseLabel": "Licenc"
 }

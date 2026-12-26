@@ -602,5 +602,22 @@
   "resetSettings": "重設設定",
   "resetSettingsText": "確定要恢復為預設設定嗎？",
   "reset": "重設",
-  "resetSettingsDone": "設定已重設"
+  "resetSettingsDone": "設定已重設",
+  "aboutTagline": "獨立 VPN 用戶端",
+  "aboutIntroTitle": "關於 NOVA",
+  "aboutIntroBody": "NOVA VPN 是一款獨立的 VPN 用戶端，旨在提供簡單、快速、可靠的連線體驗。NOVA 專屬介面、現代設計、淺色與深色主題以及連線管理工具，讓使用 VPN 服務更加便利。",
+  "aboutFeaturesTitle": "核心功能",
+  "aboutFeatureSimple": "簡單設定與便捷的 VPN 連線管理",
+  "aboutFeatureReliable": "適合日常使用的穩定可靠體驗",
+  "aboutFeatureThemes": "淺色與深色主題，適配手機和桌面裝置的回應式配置",
+  "aboutFeatureControls": "用於管理連線、帳號和設定的工具",
+  "aboutTechnologyTitle": "使用技術",
+  "aboutTechnologyBody": "在目前版本中，連線基礎架構基於 Mozilla 服務和 Fastly 網路，登入透過 Firefox Account 完成。",
+  "aboutOpenSourceBody": "NOVA 也使用其他開放原始碼專案的技術和元件；這些專案的署名和法律聲明均已保留。",
+  "aboutPrivacyTitle": "隱私與透明",
+  "aboutPrivacyBody": "NOVA VPN 不是 Mozilla 的官方產品，與 Mozilla 沒有任何關聯，也未獲得 Mozilla 的官方認可。使用 Mozilla、Fastly 和 Firefox Account 須遵循其提供方的條款和政策。",
+  "aboutPrivacyNote": "NOVA VPN 不保證完全匿名、不記錄資料或 100% 安全。",
+  "aboutDeveloperTitle": "開發者與版本",
+  "aboutDeveloperLabel": "開發者",
+  "aboutLicenseLabel": "授權條款"
 }

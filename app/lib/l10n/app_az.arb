@@ -602,5 +602,22 @@
   "resetSettings": "Ayarları sıfırla",
   "resetSettingsText": "Standart ayarlara qayıtmaq istədiyinizə əminsiniz?",
   "reset": "Sıfırla",
-  "resetSettingsDone": "Ayarlar sıfırlandı"
+  "resetSettingsDone": "Ayarlar sıfırlandı",
+  "aboutTagline": "Müstəqil VPN tətbiqi",
+  "aboutIntroTitle": "NOVA haqqında",
+  "aboutIntroBody": "NOVA VPN sadə, sürətli və etibarlı bağlantı təcrübəsi üçün hazırlanmış müstəqil VPN tətbiqidir. NOVA-ya məxsus interfeys, müasir dizayn, işıqlı və qaranlıq temaların dəstəyi və bağlantı idarəetmə alətləri VPN xidmətindən istifadəni asanlaşdırır.",
+  "aboutFeaturesTitle": "Əsas imkanlar",
+  "aboutFeatureSimple": "Sadə kurulum və VPN bağlantısının rahat idarə edilməsi",
+  "aboutFeatureReliable": "Gündəlik istifadə üçün sabit və etibarlı bağlantı təcrübəsi",
+  "aboutFeatureThemes": "İşıqlı və qaranlıq temalar, telefon və kompüter üçün cavabverən dizayn",
+  "aboutFeatureControls": "Bağlantı, hesab və parametrləri idarə etmək üçün alətlər",
+  "aboutTechnologyTitle": "İstifadə olunan texnologiyalar",
+  "aboutTechnologyBody": "Cari versiyada bağlantı infrastrukturu Mozilla xidməti və Fastly şəbəkəsi əsasında qurulub, daxil olma Firefox Account vasitəsilə həyata keçirilir.",
+  "aboutOpenSourceBody": "NOVA həmçinin digər açıq mənbə layihələrinin texnologiyalarından və komponentlərindən istifadə edir; onların müəllifləri və hüquqi bildirişləri qorunub saxlanılır.",
+  "aboutPrivacyTitle": "Məxfilik və şəffaflıq",
+  "aboutPrivacyBody": "NOVA VPN Mozilla-nın rəsmi məhsulu deyil və Mozilla ilə heç bir əlaqəsi və ya rəsmi təsdiqi yoxdur. Mozilla, Fastly və Firefox Account-dan istifadə onların xidmət təminatçılarının şərt və siyasətlərinə tabedir.",
+  "aboutPrivacyNote": "NOVA VPN tam anonimliyin, məlumat qeydinin olmamasının və ya 100% təhlükəsizliyin zəmanətini vermir.",
+  "aboutDeveloperTitle": "Hazırlayan və versiya",
+  "aboutDeveloperLabel": "Hazırlayan",
+  "aboutLicenseLabel": "Lisenziya"
 }

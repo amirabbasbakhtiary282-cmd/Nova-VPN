@@ -2120,4 +2120,55 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get resetSettingsDone => 'সেটিংস রিসেট হয়েছে';
+
+  @override
+  String get aboutTagline => 'স্বাধীন VPN ক্লায়েন্ট';
+
+  @override
+  String get aboutIntroTitle => 'NOVA সম্পর্কে';
+
+  @override
+  String get aboutIntroBody => 'NOVA VPN একটি স্বাধীন VPN ক্লায়েন্ট, যা সহজ, দ্রুত ও নির্ভরযোগ্য সংযোগের অভিজ্ঞতা দিতে ডিজাইন করা হয়েছে। NOVA-এর নিজস্ব ইন্টারফেস, আধুনিক ডিজাইন, আলো ও অন্ধকার थीम এবং সংযোগ পরিচালনার টুল VPN সেবা ব্যবহারকে সহজ করে তোলে।';
+
+  @override
+  String get aboutFeaturesTitle => 'মূল বৈশিষ্ট্য';
+
+  @override
+  String get aboutFeatureSimple => 'সহজ সেটআপ এবং VPN সংযোগ সহজে পরিচালনা';
+
+  @override
+  String get aboutFeatureReliable => 'দৈনন্দিন ব্যবহারের জন্য স্থিতিশীল ও নির্ভরযোগ্য অভিজ্ঞতা';
+
+  @override
+  String get aboutFeatureThemes => 'আলো ও অন্ধকার থিম এবং ফোন ও কম্পিউটারের জন্য প্রতিক্রিয়াশীল লেআউট';
+
+  @override
+  String get aboutFeatureControls => 'সংযোগ, অ্যাকাউন্ট ও সেটিংস পরিচালনার টুল';
+
+  @override
+  String get aboutTechnologyTitle => 'ব্যবহৃত প্রযুক্তি';
+
+  @override
+  String get aboutTechnologyBody => 'বর্তমান সংস্করণে সংযোগের অবকাঠামো Mozilla সেবা ও Fastly নেটওয়ার্কের উপর ভিত্তি করে এবং Firefox Account-এর মাধ্যমে সাইন-ইন করা হয়।';
+
+  @override
+  String get aboutOpenSourceBody => 'NOVA অন্যান্য ওপেন-সোর্স প্রকল্পের প্রযুক্তিও ব্যবহার করে; তাদের স্বীকৃতি ও আইনি বিজ্ঞপ্তি সংরক্ষিত আছে।';
+
+  @override
+  String get aboutPrivacyTitle => 'গোপনীয়তা ও স্বচ্ছতা';
+
+  @override
+  String get aboutPrivacyBody => 'NOVA VPN Mozilla-এর অফিসিয়াল পণ্য নয় এবং Mozilla-এর সঙ্গে এর কোনও সম্পর্ক বা আনুষ্ঠানিক অনুমোদন নেই। Mozilla, Fastly ও Firefox Account ব্যবহারের শর্ত তাদের প্রদানকারীদের শর্ত ও নীতিমালার অধীন।';
+
+  @override
+  String get aboutPrivacyNote => 'NOVA VPN সম্পূর্ণ বেনামী থাকা, ডেটা লগ না করা বা ১০০% নিরাপত্তার নিশ্চয়তা দেয় না।';
+
+  @override
+  String get aboutDeveloperTitle => 'ডেভেলপার ও সংস্করণ';
+
+  @override
+  String get aboutDeveloperLabel => 'ডেভেলপার';
+
+  @override
+  String get aboutLicenseLabel => 'লাইসেন্স';
 }

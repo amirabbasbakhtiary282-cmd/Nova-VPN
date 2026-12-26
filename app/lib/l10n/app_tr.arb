@@ -602,5 +602,22 @@
   "resetSettings": "Ayarları sıfırla",
   "resetSettingsText": "Varsayılan ayarlara dönmek istediğinizden emin misiniz?",
   "reset": "Sıfırla",
-  "resetSettingsDone": "Ayarlar sıfırlandı"
+  "resetSettingsDone": "Ayarlar sıfırlandı",
+  "aboutTagline": "Bağımsız VPN istemcisi",
+  "aboutIntroTitle": "NOVA hakkında",
+  "aboutIntroBody": "NOVA VPN, basit, hızlı ve güvenilir bir bağlantı deneyimi sunmak için tasarlanmış bağımsız bir VPN istemcisidir. NOVA’ya özel arayüzü, modern tasarımı, aydınlık ve karanlık temaları ve bağlantı yönetim araçları VPN hizmetini kullanmayı kolaylaştırır.",
+  "aboutFeaturesTitle": "Temel özellikler",
+  "aboutFeatureSimple": "Kolay kurulum ve VPN bağlantısını doğrudan yönetme",
+  "aboutFeatureReliable": "Günlük kullanım için kararlı ve güvenilir bir deneyim",
+  "aboutFeatureThemes": "Aydınlık ve karanlık temalar; telefon ve masaüstü için uyumlu düzen",
+  "aboutFeatureControls": "Bağlantıları, hesapları ve ayarları yönetmek için araçlar",
+  "aboutTechnologyTitle": "Kullanılan teknolojiler",
+  "aboutTechnologyBody": "Mevcut sürümde bağlantı altyapısı Mozilla hizmeti ve Fastly ağı üzerine kuruludur; giriş Firefox Account ile yapılır.",
+  "aboutOpenSourceBody": "NOVA ayrıca diğer açık kaynak projelerin teknolojilerini ve bileşenlerini kullanır; adlarını ve yasal bildirimlerini korur.",
+  "aboutPrivacyTitle": "Gizlilik ve şeffaflık",
+  "aboutPrivacyBody": "NOVA VPN Mozilla’nın resmi ürünü değildir ve Mozilla ile herhangi bir bağlantısı veya resmi onayı yoktur. Mozilla, Fastly ve Firefox Account kullanımı, sağlayıcılarının koşul ve politikalarına tabidir.",
+  "aboutPrivacyNote": "NOVA VPN tam anonimlik, veri kayıtlarının bulunmaması veya %100 güvenlik vaat etmez.",
+  "aboutDeveloperTitle": "Geliştirici ve sürüm",
+  "aboutDeveloperLabel": "Geliştirici",
+  "aboutLicenseLabel": "Lisans"
 }

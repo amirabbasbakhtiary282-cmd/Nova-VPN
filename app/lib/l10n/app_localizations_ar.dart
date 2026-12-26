@@ -2133,4 +2133,55 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get resetSettingsDone => 'أُعيد ضبط الإعدادات';
+
+  @override
+  String get aboutTagline => 'عميل VPN مستقل';
+
+  @override
+  String get aboutIntroTitle => 'حول NOVA';
+
+  @override
+  String get aboutIntroBody => 'NOVA VPN عميل مستقل لـ VPN صُمم لتجربة اتصال بسيطة وسريعة وموثوقة. واجهة NOVA المخصصة وتصميمه العصري ودعمه للوضعين الفاتح والداكن وأدوات إدارة الاتصال تجعله أسهل في استخدام خدمة VPN.';
+
+  @override
+  String get aboutFeaturesTitle => 'الميزات الأساسية';
+
+  @override
+  String get aboutFeatureSimple => 'إعداد بسيط وإدارة مباشرة لاتصال VPN';
+
+  @override
+  String get aboutFeatureReliable => 'تجربة مستقرة وموثوقة للاستخدام اليومي';
+
+  @override
+  String get aboutFeatureThemes => 'الوضع الفاتح والداكن وتصميم متجاوب للهواتف وأجهزة الكمبيوتر';
+
+  @override
+  String get aboutFeatureControls => 'أدوات لإدارة الاتصالات والحسابات والإعدادات';
+
+  @override
+  String get aboutTechnologyTitle => 'التقنيات المستخدمة';
+
+  @override
+  String get aboutTechnologyBody => 'في الإصدار الحالي، تعتمد البنية التحتية للاتصال على خدمة Mozilla وشبكة Fastly، وتسجيل الدخول يتم عبر Firefox Account.';
+
+  @override
+  String get aboutOpenSourceBody => 'يستخدم NOVA أيضًا تقنيات ومكونات من مشاريع مفتوحة المصدر أخرى، مع الحفاظ على الاعتراف وإشعارات الحقوق الخاصة بها.';
+
+  @override
+  String get aboutPrivacyTitle => 'الخصوصية والشفافية';
+
+  @override
+  String get aboutPrivacyBody => 'NOVA VPN ليس منتجاً رسمياً من Mozilla ولا يرتبط بها ولا يحصل على تأييدها الرسمي. استخدام Mozilla وFastly وFirefox Account يخضع لشروط وسياسات مقدميها.';
+
+  @override
+  String get aboutPrivacyNote => 'لا يضمن NOVA VPN إخفاء الهوية بالكامل أو عدم تسجيل البيانات أو أماناً بنسبة 100٪.';
+
+  @override
+  String get aboutDeveloperTitle => 'المطور والإصدار';
+
+  @override
+  String get aboutDeveloperLabel => 'المطور';
+
+  @override
+  String get aboutLicenseLabel => 'الترخيص';
 }

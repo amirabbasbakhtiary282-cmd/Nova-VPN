@@ -602,5 +602,22 @@
   "resetSettings": "Đặt lại cài đặt",
   "resetSettingsText": "Bạn có chắc muốn quay lại cài đặt mặc định không?",
   "reset": "Đặt lại",
-  "resetSettingsDone": "Đã đặt lại cài đặt"
+  "resetSettingsDone": "Đã đặt lại cài đặt",
+  "aboutTagline": "Ứng dụng VPN độc lập",
+  "aboutIntroTitle": "Về NOVA",
+  "aboutIntroBody": "NOVA VPN là một ứng dụng VPN độc lập được thiết kế để mang lại trải nghiệm kết nối đơn giản, nhanh chóng và đáng tin cậy. Giao diện NOVA riêng biệt, thiết kế hiện đại, chế độ sáng và tối cùng các công cụ quản lý kết nối giúp việc sử dụng dịch vụ VPN trở nên dễ dàng hơn.",
+  "aboutFeaturesTitle": "Tính năng chính",
+  "aboutFeatureSimple": "Thiết lập đơn giản và quản lý kết nối VPN trực tiếp",
+  "aboutFeatureReliable": "Trải nghiệm ổn định và đáng tin cậy cho việc sử dụng hằng ngày",
+  "aboutFeatureThemes": "Chế độ sáng và tối với bố cục thích ứng cho điện thoại và máy tính",
+  "aboutFeatureControls": "Công cụ quản lý kết nối, tài khoản và cài đặt",
+  "aboutTechnologyTitle": "Công nghệ sử dụng",
+  "aboutTechnologyBody": "Trong phiên bản hiện tại, hạ tầng kết nối dựa trên dịch vụ Mozilla và mạng Fastly, việc đăng nhập thực hiện qua Firefox Account.",
+  "aboutOpenSourceBody": "NOVA cũng sử dụng các công nghệ và thành phần từ những dự án mã nguồn mở khác; các ghi nhận tác giả và thông báo pháp lý của chúng được giữ nguyên.",
+  "aboutPrivacyTitle": "Riêng tư và minh bạch",
+  "aboutPrivacyBody": "NOVA VPN không phải sản phẩm chính thức của Mozilla và không có liên kết hay sự xác nhận chính thức từ Mozilla. Việc sử dụng Mozilla, Fastly và Firefox Account tuân theo điều khoản và chính sách của nhà cung cấp.",
+  "aboutPrivacyNote": "NOVA VPN không cam kết ẩn danh hoàn toàn, không ghi nhật ký dữ liệu hoặc bảo mật 100%.",
+  "aboutDeveloperTitle": "Nhà phát triển và phiên bản",
+  "aboutDeveloperLabel": "Nhà phát triển",
+  "aboutLicenseLabel": "Giấy phép"
 }

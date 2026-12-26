@@ -2142,4 +2142,55 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get resetSettingsDone => 'Настройки сброшены';
+
+  @override
+  String get aboutTagline => 'Независимый VPN-клиент';
+
+  @override
+  String get aboutIntroTitle => 'О NOVA';
+
+  @override
+  String get aboutIntroBody => 'NOVA VPN — независимый VPN-клиент, созданный для простого, быстрого и надёжного подключения. Собственный интерфейс NOVA, современный дизайн, светлая и тёмная темы и инструменты управления подключениями упрощают использование VPN-сервиса.';
+
+  @override
+  String get aboutFeaturesTitle => 'Основные возможности';
+
+  @override
+  String get aboutFeatureSimple => 'Простая настройка и удобное управление VPN-подключением';
+
+  @override
+  String get aboutFeatureReliable => 'Стабильная и надёжная работа в повседневном использовании';
+
+  @override
+  String get aboutFeatureThemes => 'Светлая и тёмная темы и адаптивный интерфейс для телефона и компьютера';
+
+  @override
+  String get aboutFeatureControls => 'Инструменты для управления подключениями, аккаунтами и настройками';
+
+  @override
+  String get aboutTechnologyTitle => 'Используемые технологии';
+
+  @override
+  String get aboutTechnologyBody => 'В текущей версии инфраструктура подключения основана на сервисе Mozilla и сети Fastly, а вход выполняется через Firefox Account.';
+
+  @override
+  String get aboutOpenSourceBody => 'NOVA также использует технологии и компоненты других проектов с открытым кодом; их авторство и юридические уведомления сохранены.';
+
+  @override
+  String get aboutPrivacyTitle => 'Конфиденциальность и прозрачность';
+
+  @override
+  String get aboutPrivacyBody => 'NOVA VPN не является официальным продуктом Mozilla, не связан с ней и не имеет её официального одобрения. Использование Mozilla, Fastly и Firefox Account регулируется условиями и политиками их провайдеров.';
+
+  @override
+  String get aboutPrivacyNote => 'NOVA VPN не обещает полную анонимность, отсутствие журналирования данных или безопасность на 100%.';
+
+  @override
+  String get aboutDeveloperTitle => 'Разработчик и версия';
+
+  @override
+  String get aboutDeveloperLabel => 'Разработчик';
+
+  @override
+  String get aboutLicenseLabel => 'Лицензия';
 }

@@ -2133,4 +2133,55 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get resetSettingsDone => 'Settings reset';
+
+  @override
+  String get aboutTagline => 'Independent VPN client';
+
+  @override
+  String get aboutIntroTitle => 'About NOVA';
+
+  @override
+  String get aboutIntroBody => 'NOVA VPN is an independent VPN client designed for a simple, fast, and reliable connection experience. Its dedicated NOVA interface, modern design, light and dark themes, and connection-management tools make using a VPN service easier.';
+
+  @override
+  String get aboutFeaturesTitle => 'Key features';
+
+  @override
+  String get aboutFeatureSimple => 'Simple setup and straightforward VPN connection management';
+
+  @override
+  String get aboutFeatureReliable => 'A steady, dependable experience for everyday use';
+
+  @override
+  String get aboutFeatureThemes => 'Light and dark themes with a responsive phone and desktop layout';
+
+  @override
+  String get aboutFeatureControls => 'Tools for managing connections, accounts, and settings';
+
+  @override
+  String get aboutTechnologyTitle => 'Technologies used';
+
+  @override
+  String get aboutTechnologyBody => 'In the current version, the connection infrastructure is based on the Mozilla service and Fastly\'s network, and signing in is done through Firefox Account.';
+
+  @override
+  String get aboutOpenSourceBody => 'NOVA also uses technologies and components from other open-source projects. Credit and legal notices for them are preserved.';
+
+  @override
+  String get aboutPrivacyTitle => 'Privacy and transparency';
+
+  @override
+  String get aboutPrivacyBody => 'NOVA VPN is not an official Mozilla product and has no affiliation with or endorsement from Mozilla. Use of Mozilla, Fastly, and Firefox Account is subject to their providers\' terms and policies.';
+
+  @override
+  String get aboutPrivacyNote => 'NOVA VPN does not promise complete anonymity, no data logging, or 100% security.';
+
+  @override
+  String get aboutDeveloperTitle => 'Developer and version';
+
+  @override
+  String get aboutDeveloperLabel => 'Developer';
+
+  @override
+  String get aboutLicenseLabel => 'License';
 }

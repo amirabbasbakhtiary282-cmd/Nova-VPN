@@ -602,5 +602,22 @@
   "resetSettings": "Atur ulang pengaturan",
   "resetSettingsText": "Yakin ingin kembali ke pengaturan bawaan?",
   "reset": "Atur ulang",
-  "resetSettingsDone": "Pengaturan diatur ulang"
+  "resetSettingsDone": "Pengaturan diatur ulang",
+  "aboutTagline": "Klien VPN independen",
+  "aboutIntroTitle": "Tentang NOVA",
+  "aboutIntroBody": "NOVA VPN adalah klien VPN independen yang dirancang untuk pengalaman koneksi yang sederhana, cepat, dan andal. Antarmuka khas NOVA, desain modern, tema terang dan gelap, serta alat pengelolaan koneksi membuat penggunaan layanan VPN lebih mudah.",
+  "aboutFeaturesTitle": "Fitur utama",
+  "aboutFeatureSimple": "Pengaturan sederhana dan pengelolaan koneksi VPN yang mudah",
+  "aboutFeatureReliable": "Pengalaman yang stabil dan andal untuk penggunaan sehari-hari",
+  "aboutFeatureThemes": "Tema terang dan gelap dengan tata letak responsif untuk ponsel dan desktop",
+  "aboutFeatureControls": "Alat untuk mengelola koneksi, akun, dan pengaturan",
+  "aboutTechnologyTitle": "Teknologi yang digunakan",
+  "aboutTechnologyBody": "Pada versi saat ini, infrastruktur koneksi berbasis layanan Mozilla dan jaringan Fastly, serta masuk melalui Firefox Account.",
+  "aboutOpenSourceBody": "NOVA juga menggunakan teknologi dan komponen dari proyek open source lainnya; kredit dan pemberitahuan hukumnya tetap terjaga.",
+  "aboutPrivacyTitle": "Privasi dan transparansi",
+  "aboutPrivacyBody": "NOVA VPN bukan produk resmi Mozilla dan tidak berafiliasi atau didukung secara resmi oleh Mozilla. Penggunaan Mozilla, Fastly, dan Firefox Account tunduk pada ketentuan dan kebijakan penyedia masing-masing.",
+  "aboutPrivacyNote": "NOVA VPN tidak menjanjikan anonimitas lengkap, tanpa pencatatan data, atau keamanan 100%.",
+  "aboutDeveloperTitle": "Pengembang dan versi",
+  "aboutDeveloperLabel": "Pengembang",
+  "aboutLicenseLabel": "Lisensi"
 }

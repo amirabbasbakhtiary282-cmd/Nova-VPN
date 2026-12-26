@@ -602,5 +602,22 @@
   "resetSettings": "إعادة ضبط الإعدادات",
   "resetSettingsText": "هل أنت متأكد أنك تريد العودة إلى الإعدادات الافتراضية؟",
   "reset": "إعادة ضبط",
-  "resetSettingsDone": "أُعيد ضبط الإعدادات"
+  "resetSettingsDone": "أُعيد ضبط الإعدادات",
+  "aboutTagline": "عميل VPN مستقل",
+  "aboutIntroTitle": "حول NOVA",
+  "aboutIntroBody": "NOVA VPN عميل مستقل لـ VPN صُمم لتجربة اتصال بسيطة وسريعة وموثوقة. واجهة NOVA المخصصة وتصميمه العصري ودعمه للوضعين الفاتح والداكن وأدوات إدارة الاتصال تجعله أسهل في استخدام خدمة VPN.",
+  "aboutFeaturesTitle": "الميزات الأساسية",
+  "aboutFeatureSimple": "إعداد بسيط وإدارة مباشرة لاتصال VPN",
+  "aboutFeatureReliable": "تجربة مستقرة وموثوقة للاستخدام اليومي",
+  "aboutFeatureThemes": "الوضع الفاتح والداكن وتصميم متجاوب للهواتف وأجهزة الكمبيوتر",
+  "aboutFeatureControls": "أدوات لإدارة الاتصالات والحسابات والإعدادات",
+  "aboutTechnologyTitle": "التقنيات المستخدمة",
+  "aboutTechnologyBody": "في الإصدار الحالي، تعتمد البنية التحتية للاتصال على خدمة Mozilla وشبكة Fastly، وتسجيل الدخول يتم عبر Firefox Account.",
+  "aboutOpenSourceBody": "يستخدم NOVA أيضًا تقنيات ومكونات من مشاريع مفتوحة المصدر أخرى، مع الحفاظ على الاعتراف وإشعارات الحقوق الخاصة بها.",
+  "aboutPrivacyTitle": "الخصوصية والشفافية",
+  "aboutPrivacyBody": "NOVA VPN ليس منتجاً رسمياً من Mozilla ولا يرتبط بها ولا يحصل على تأييدها الرسمي. استخدام Mozilla وFastly وFirefox Account يخضع لشروط وسياسات مقدميها.",
+  "aboutPrivacyNote": "لا يضمن NOVA VPN إخفاء الهوية بالكامل أو عدم تسجيل البيانات أو أماناً بنسبة 100٪.",
+  "aboutDeveloperTitle": "المطور والإصدار",
+  "aboutDeveloperLabel": "المطور",
+  "aboutLicenseLabel": "الترخيص"
 }

@@ -2111,4 +2111,55 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get resetSettingsDone => 'تنظیمات به حالت پیش‌فرض برگشت';
+
+  @override
+  String get aboutTagline => 'کلاینت مستقل VPN';
+
+  @override
+  String get aboutIntroTitle => 'درباره NOVA';
+
+  @override
+  String get aboutIntroBody => 'NOVA VPN یک کلاینت مستقل برای برقراری اتصال VPN است که با هدف تجربه‌ای ساده، سریع و قابل‌اعتماد طراحی شده است. رابط کاربری اختصاصی NOVA، طراحی مدرن، پشتیبانی از تم روشن و تاریک و ابزارهای مدیریت اتصال، استفاده از سرویس VPN را ساده‌تر می‌کنند.';
+
+  @override
+  String get aboutFeaturesTitle => 'قابلیت‌های اصلی';
+
+  @override
+  String get aboutFeatureSimple => 'راه‌اندازی ساده و مدیریت آسان اتصال VPN';
+
+  @override
+  String get aboutFeatureReliable => 'تجربه‌ای پایدار و قابل‌اعتماد برای استفاده روزمره';
+
+  @override
+  String get aboutFeatureThemes => 'تم روشن و تاریک و رابط واکنش‌گرا برای گوشی و دسکتاپ';
+
+  @override
+  String get aboutFeatureControls => 'ابزارهای مدیریت اتصالات، حساب‌ها و تنظیمات';
+
+  @override
+  String get aboutTechnologyTitle => 'فناوری‌های مورد استفاده';
+
+  @override
+  String get aboutTechnologyBody => 'در نسخه فعلی، زیرساخت اتصال مبتنی بر سرویس Mozilla و شبکه Fastly است و ورود به سرویس از طریق Firefox Account انجام می‌شود.';
+
+  @override
+  String get aboutOpenSourceBody => 'NOVA همچنین از فناوری‌ها و اجزای متن‌باز پروژه‌های دیگر استفاده می‌کند؛ اعتبار و اعلان‌های حقوقی آن‌ها حفظ شده است.';
+
+  @override
+  String get aboutPrivacyTitle => 'حریم خصوصی و شفافیت';
+
+  @override
+  String get aboutPrivacyBody => 'NOVA VPN یک محصول رسمی Mozilla نیست و هیچ وابستگی یا تأیید رسمی از سوی Mozilla ندارد. استفاده از Mozilla، Fastly و Firefox Account تابع شرایط و سیاست‌های ارائه‌دهندگان آن‌ها است.';
+
+  @override
+  String get aboutPrivacyNote => 'NOVA VPN ناشناس‌ماندن کامل، عدم ثبت اطلاعات یا امنیت صددرصدی را تضمین نمی‌کند.';
+
+  @override
+  String get aboutDeveloperTitle => 'اطلاعات توسعه‌دهنده و نسخه';
+
+  @override
+  String get aboutDeveloperLabel => 'توسعه‌دهنده';
+
+  @override
+  String get aboutLicenseLabel => 'مجوز';
 }

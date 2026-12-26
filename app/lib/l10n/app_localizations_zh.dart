@@ -2037,6 +2037,57 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get resetSettingsDone => '设置已重置';
+
+  @override
+  String get aboutTagline => '独立 VPN 客户端';
+
+  @override
+  String get aboutIntroTitle => '关于 NOVA';
+
+  @override
+  String get aboutIntroBody => 'NOVA VPN 是一款独立的 VPN 客户端，旨在提供简单、快速、可靠的连接体验。NOVA 专属界面、现代设计、浅色与深色主题以及连接管理工具，让使用 VPN 服务更加便捷。';
+
+  @override
+  String get aboutFeaturesTitle => '核心功能';
+
+  @override
+  String get aboutFeatureSimple => '简单设置与便捷的 VPN 连接管理';
+
+  @override
+  String get aboutFeatureReliable => '适合日常使用的稳定可靠体验';
+
+  @override
+  String get aboutFeatureThemes => '浅色与深色主题，适配手机和桌面设备的响应式布局';
+
+  @override
+  String get aboutFeatureControls => '用于管理连接、账户和设置的工具';
+
+  @override
+  String get aboutTechnologyTitle => '使用技术';
+
+  @override
+  String get aboutTechnologyBody => '在当前版本中，连接基础设施基于 Mozilla 服务和 Fastly 网络，登录通过 Firefox Account 完成。';
+
+  @override
+  String get aboutOpenSourceBody => 'NOVA 还使用其他开源项目的技术和组件；这些项目的署名和法律声明均已保留。';
+
+  @override
+  String get aboutPrivacyTitle => '隐私与透明';
+
+  @override
+  String get aboutPrivacyBody => 'NOVA VPN 不是 Mozilla 的官方产品，与 Mozilla 没有任何关联，也未获得 Mozilla 的官方认可。使用 Mozilla、Fastly 和 Firefox Account 须遵循其提供方的条款和政策。';
+
+  @override
+  String get aboutPrivacyNote => 'NOVA VPN 不承诺完全匿名、不记录数据或 100% 安全。';
+
+  @override
+  String get aboutDeveloperTitle => '开发者与版本';
+
+  @override
+  String get aboutDeveloperLabel => '开发者';
+
+  @override
+  String get aboutLicenseLabel => '许可证';
 }
 
 /// The translations for Chinese, using the Han script (`zh_Hant`).
@@ -4073,4 +4124,55 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get resetSettingsDone => '設定已重設';
+
+  @override
+  String get aboutTagline => '獨立 VPN 用戶端';
+
+  @override
+  String get aboutIntroTitle => '關於 NOVA';
+
+  @override
+  String get aboutIntroBody => 'NOVA VPN 是一款獨立的 VPN 用戶端，旨在提供簡單、快速、可靠的連線體驗。NOVA 專屬介面、現代設計、淺色與深色主題以及連線管理工具，讓使用 VPN 服務更加便利。';
+
+  @override
+  String get aboutFeaturesTitle => '核心功能';
+
+  @override
+  String get aboutFeatureSimple => '簡單設定與便捷的 VPN 連線管理';
+
+  @override
+  String get aboutFeatureReliable => '適合日常使用的穩定可靠體驗';
+
+  @override
+  String get aboutFeatureThemes => '淺色與深色主題，適配手機和桌面裝置的回應式配置';
+
+  @override
+  String get aboutFeatureControls => '用於管理連線、帳號和設定的工具';
+
+  @override
+  String get aboutTechnologyTitle => '使用技術';
+
+  @override
+  String get aboutTechnologyBody => '在目前版本中，連線基礎架構基於 Mozilla 服務和 Fastly 網路，登入透過 Firefox Account 完成。';
+
+  @override
+  String get aboutOpenSourceBody => 'NOVA 也使用其他開放原始碼專案的技術和元件；這些專案的署名和法律聲明均已保留。';
+
+  @override
+  String get aboutPrivacyTitle => '隱私與透明';
+
+  @override
+  String get aboutPrivacyBody => 'NOVA VPN 不是 Mozilla 的官方產品，與 Mozilla 沒有任何關聯，也未獲得 Mozilla 的官方認可。使用 Mozilla、Fastly 和 Firefox Account 須遵循其提供方的條款和政策。';
+
+  @override
+  String get aboutPrivacyNote => 'NOVA VPN 不保證完全匿名、不記錄資料或 100% 安全。';
+
+  @override
+  String get aboutDeveloperTitle => '開發者與版本';
+
+  @override
+  String get aboutDeveloperLabel => '開發者';
+
+  @override
+  String get aboutLicenseLabel => '授權條款';
 }

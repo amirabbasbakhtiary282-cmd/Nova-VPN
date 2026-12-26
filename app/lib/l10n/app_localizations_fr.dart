@@ -2146,4 +2146,55 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get resetSettingsDone => 'Réglages réinitialisés';
+
+  @override
+  String get aboutTagline => 'Client VPN indépendant';
+
+  @override
+  String get aboutIntroTitle => 'À propos de NOVA';
+
+  @override
+  String get aboutIntroBody => 'NOVA VPN est un client VPN indépendant conçu pour offrir une expérience de connexion simple, rapide et fiable. Son interface NOVA dédiée, son design moderne, ses thèmes clair et sombre et ses outils de gestion des connexions simplifient l’utilisation d’un service VPN.';
+
+  @override
+  String get aboutFeaturesTitle => 'Fonctionnalités principales';
+
+  @override
+  String get aboutFeatureSimple => 'Configuration simple et gestion directe de la connexion VPN';
+
+  @override
+  String get aboutFeatureReliable => 'Une expérience stable et fiable au quotidien';
+
+  @override
+  String get aboutFeatureThemes => 'Thèmes clair et sombre avec une mise en page adaptable pour mobile et ordinateur';
+
+  @override
+  String get aboutFeatureControls => 'Outils pour gérer les connexions, les comptes et les réglages';
+
+  @override
+  String get aboutTechnologyTitle => 'Technologies utilisées';
+
+  @override
+  String get aboutTechnologyBody => 'Dans la version actuelle, l’infrastructure de connexion repose sur le service Mozilla et le réseau Fastly, et la connexion se fait via Firefox Account.';
+
+  @override
+  String get aboutOpenSourceBody => 'NOVA utilise également des technologies et des composants d’autres projets open source ; leurs crédits et mentions légales sont conservés.';
+
+  @override
+  String get aboutPrivacyTitle => 'Confidentialité et transparence';
+
+  @override
+  String get aboutPrivacyBody => 'NOVA VPN n’est pas un produit officiel de Mozilla et n’est ni affilié à Mozilla ni approuvé par celle-ci. L’utilisation de Mozilla, Fastly et Firefox Account est soumise aux conditions et politiques de leurs fournisseurs.';
+
+  @override
+  String get aboutPrivacyNote => 'NOVA VPN ne promet ni anonymat complet, ni absence de journalisation des données, ni sécurité à 100 %.';
+
+  @override
+  String get aboutDeveloperTitle => 'Développeur et version';
+
+  @override
+  String get aboutDeveloperLabel => 'Développeur';
+
+  @override
+  String get aboutLicenseLabel => 'Licence';
 }

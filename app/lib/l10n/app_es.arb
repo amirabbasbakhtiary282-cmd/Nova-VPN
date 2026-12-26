@@ -602,5 +602,22 @@
   "resetSettings": "Restablecer ajustes",
   "resetSettingsText": "¿Seguro que quieres volver a los ajustes predeterminados?",
   "reset": "Restablecer",
-  "resetSettingsDone": "Ajustes restablecidos"
+  "resetSettingsDone": "Ajustes restablecidos",
+  "aboutTagline": "Cliente VPN independiente",
+  "aboutIntroTitle": "Acerca de NOVA",
+  "aboutIntroBody": "NOVA VPN es un cliente VPN independiente diseñado para ofrecer una experiencia de conexión simple, rápida y fiable. Su interfaz propia de NOVA, su diseño moderno, los temas claro y oscuro y las herramientas de gestión de conexiones facilitan el uso de un servicio VPN.",
+  "aboutFeaturesTitle": "Funciones principales",
+  "aboutFeatureSimple": "Configuración sencilla y gestión directa de la conexión VPN",
+  "aboutFeatureReliable": "Una experiencia estable y fiable para el uso diario",
+  "aboutFeatureThemes": "Temas claro y oscuro con un diseño adaptable para móvil y escritorio",
+  "aboutFeatureControls": "Herramientas para gestionar conexiones, cuentas y ajustes",
+  "aboutTechnologyTitle": "Tecnologías utilizadas",
+  "aboutTechnologyBody": "En la versión actual, la infraestructura de conexión se basa en el servicio de Mozilla y la red de Fastly, y el inicio de sesión se realiza mediante Firefox Account.",
+  "aboutOpenSourceBody": "NOVA también utiliza tecnologías y componentes de otros proyectos de código abierto; se conservan sus créditos y avisos legales.",
+  "aboutPrivacyTitle": "Privacidad y transparencia",
+  "aboutPrivacyBody": "NOVA VPN no es un producto oficial de Mozilla ni está vinculado a Mozilla ni cuenta con su respaldo oficial. El uso de Mozilla, Fastly y Firefox Account está sujeto a las condiciones y políticas de sus proveedores.",
+  "aboutPrivacyNote": "NOVA VPN no garantiza el anonimato completo, la ausencia de registros de datos ni una seguridad del 100 %.",
+  "aboutDeveloperTitle": "Desarrollador y versión",
+  "aboutDeveloperLabel": "Desarrollador",
+  "aboutLicenseLabel": "Licencia"
 }
