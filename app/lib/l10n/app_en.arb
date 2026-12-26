@@ -1,6 +1,6 @@
 {
   "@@locale": "en",
-  "appTitle": "amir webstudio vpn",
+  "appTitle": "NOVA VPN",
   "navOverview": "Overview",
   "navAccounts": "Accounts",
   "navSettings": "Settings",
@@ -788,7 +788,7 @@
       }
     }
   },
-  "updateDeniedMac": "macOS didn't let the app update itself to version {version}. Allow amir webstudio vpn in System Settings › Privacy & Security › App Management, or download the new version.",
+  "updateDeniedMac": "macOS didn't let the app update itself to version {version}. Allow NOVA VPN in System Settings › Privacy & Security › App Management, or download the new version.",
   "@updateDeniedMac": {
     "placeholders": {
       "version": {
@@ -1039,7 +1039,7 @@
   "tunMissing": "The TUN service isn't installed.",
   "tunOutdated": "The TUN service is older than this app. Install it again to use TUN mode.",
   "tunAppOutdated": "The TUN service is newer than this app. Update the app to use TUN mode.",
-  "tunBusy": "Another copy of amir webstudio vpn is using TUN mode.",
+  "tunBusy": "Another copy of NOVA VPN is using TUN mode.",
   "tunNoDriver": "The system's TUN driver isn't available. Restart the computer and try again.",
   "tunInstall": "Install",
   "tunInstallAgain": "Install again",
@@ -1047,11 +1047,11 @@
   "removeTunService": "Remove the TUN service",
   "removeTunServiceHint": "Removes the system service that TUN mode uses. Choosing TUN again installs it again.",
   "tunServiceRemoved": "The TUN service was removed.",
-  "tunInstallPrompt": "amir webstudio vpn wants to install the service for TUN mode.",
+  "tunInstallPrompt": "NOVA VPN wants to install the service for TUN mode.",
   "@tunInstallPrompt": {
     "description": "macOS: the reason its administrator password prompt shows when the app installs the TUN mode's service."
   },
-  "tunRemovePrompt": "amir webstudio vpn wants to remove the service for TUN mode.",
+  "tunRemovePrompt": "NOVA VPN wants to remove the service for TUN mode.",
   "@tunRemovePrompt": {
     "description": "macOS: the reason its administrator password prompt shows when the app removes the TUN mode's service while the service does not run."
   },
@@ -1233,5 +1233,22 @@
   "@resetSettings": {"description": "Settings list, the last row of the App group: puts the connection's settings back at their defaults, after a confirmation."},
   "resetSettingsText": "Are you sure you want to go back to the default settings?",
   "reset": "Reset",
-  "resetSettingsDone": "Settings reset"
+  "resetSettingsDone": "Settings reset",
+  "aboutTagline": "Independent VPN client",
+  "aboutIntroTitle": "About NOVA",
+  "aboutIntroBody": "NOVA VPN is an independent VPN client designed for a simple, fast, and reliable connection experience. Its dedicated NOVA interface, modern design, light and dark themes, and connection-management tools make using a VPN service easier.",
+  "aboutFeaturesTitle": "Key features",
+  "aboutFeatureSimple": "Simple setup and straightforward VPN connection management",
+  "aboutFeatureReliable": "A steady, dependable experience for everyday use",
+  "aboutFeatureThemes": "Light and dark themes with a responsive phone and desktop layout",
+  "aboutFeatureControls": "Tools for managing connections, accounts, and settings",
+  "aboutTechnologyTitle": "Technologies used",
+  "aboutTechnologyBody": "In the current version, the connection infrastructure is based on the Mozilla service and Fastly's network, and signing in is done through Firefox Account.",
+  "aboutOpenSourceBody": "NOVA also uses technologies and components from other open-source projects. Credit and legal notices for them are preserved.",
+  "aboutPrivacyTitle": "Privacy and transparency",
+  "aboutPrivacyBody": "NOVA VPN is not an official Mozilla product and has no affiliation with or endorsement from Mozilla. Use of Mozilla, Fastly, and Firefox Account is subject to their providers' terms and policies.",
+  "aboutPrivacyNote": "NOVA VPN does not promise complete anonymity, no data logging, or 100% security.",
+  "aboutDeveloperTitle": "Developer and version",
+  "aboutDeveloperLabel": "Developer",
+  "aboutLicenseLabel": "License"
 }

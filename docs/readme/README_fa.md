@@ -5,13 +5,13 @@
 </div>
 <br>
 
-<p align="center"><img src="../images/logo.png" width="92" alt="amir webstudio vpn"></p>
+<p align="center"><img src="../images/logo.png" width="92" alt="NOVA VPN"></p>
 
-<h1 align="center">amir webstudio vpn</h1>
+<h1 align="center">NOVA VPN</h1>
 
 <p dir="rtl">این فورک مستقل بر پایه <a href="https://github.com/armanlife/arman-vpn-client">Arman VPN</a> ساخته شده است. تغییرات شامل طراحی صفحه اتصال، منوها، تم روشن و تیره، نام و آیکون‌های برنامه است. منطق اتصال و مسیریابی همان نسخه اصلی است. این پروژه وابسته به موزیلا نیست.</p>
 
-<p dir="rtl" align="center"><b><a href="https://github.com/amir-nazarmohammadi/amir-webstudio-vpn/releases">دانلود amir webstudio vpn برای اندروید، ویندوز، مک و لینوکس</a></b></p>
+<p dir="rtl" align="center"><b><a href="https://github.com/amir-nazarmohammadi/amir-webstudio-vpn/releases">دانلود NOVA VPN برای اندروید، ویندوز، مک و لینوکس</a></b></p>
 
 <p dir="rtl">شناسه‌های نصب اصلی حفظ شده‌اند. امضای اندروید متفاوت است و امکان نصب مستقیم روی نسخه اصلی وجود ندارد. پیش از تغییر نسخه از اطلاعات لازم نسخه پشتیبان بگیرید. برای به‌روزرسانی این فورک از صفحه انتشار بالا استفاده کنید. لینک‌های راهنمای اصلی در پایین صفحه مربوط به Arman VPN هستند.</p>
 

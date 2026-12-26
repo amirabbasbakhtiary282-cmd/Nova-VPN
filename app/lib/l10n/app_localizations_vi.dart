@@ -10,7 +10,7 @@ class AppLocalizationsVi extends AppLocalizations {
   AppLocalizationsVi([String locale = 'vi']) : super(locale);
 
   @override
-  String get appTitle => 'amir webstudio vpn';
+  String get appTitle => 'NOVA VPN';
 
   @override
   String get navOverview => 'Tổng quan';
@@ -1304,7 +1304,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String updateDeniedMac(String version) {
-    return 'macOS không cho ứng dụng tự cập nhật lên phiên bản $version. Hãy cho phép amir webstudio vpn trong System Settings › Privacy & Security › App Management, hoặc tải phiên bản mới.';
+    return 'macOS không cho ứng dụng tự cập nhật lên phiên bản $version. Hãy cho phép NOVA VPN trong System Settings › Privacy & Security › App Management, hoặc tải phiên bản mới.';
   }
 
   @override
@@ -1748,7 +1748,7 @@ class AppLocalizationsVi extends AppLocalizations {
       'Dịch vụ TUN mới hơn ứng dụng này. Hãy cập nhật ứng dụng để dùng chế độ TUN.';
 
   @override
-  String get tunBusy => 'Một bản amir webstudio vpn khác đang dùng chế độ TUN.';
+  String get tunBusy => 'Một bản NOVA VPN khác đang dùng chế độ TUN.';
 
   @override
   String get tunNoDriver =>
@@ -1775,11 +1775,11 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get tunInstallPrompt =>
-      'amir webstudio vpn muốn cài đặt dịch vụ cho chế độ TUN.';
+      'NOVA VPN muốn cài đặt dịch vụ cho chế độ TUN.';
 
   @override
   String get tunRemovePrompt =>
-      'amir webstudio vpn muốn gỡ dịch vụ của chế độ TUN.';
+      'NOVA VPN muốn gỡ dịch vụ của chế độ TUN.';
 
   @override
   String tunRemoveFailed(String error) {
@@ -2124,4 +2124,55 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get resetSettingsDone => 'Đã đặt lại cài đặt';
+
+  @override
+  String get aboutTagline => 'Ứng dụng VPN độc lập';
+
+  @override
+  String get aboutIntroTitle => 'Về NOVA';
+
+  @override
+  String get aboutIntroBody => 'NOVA VPN là một ứng dụng VPN độc lập được thiết kế để mang lại trải nghiệm kết nối đơn giản, nhanh chóng và đáng tin cậy. Giao diện NOVA riêng biệt, thiết kế hiện đại, chế độ sáng và tối cùng các công cụ quản lý kết nối giúp việc sử dụng dịch vụ VPN trở nên dễ dàng hơn.';
+
+  @override
+  String get aboutFeaturesTitle => 'Tính năng chính';
+
+  @override
+  String get aboutFeatureSimple => 'Thiết lập đơn giản và quản lý kết nối VPN trực tiếp';
+
+  @override
+  String get aboutFeatureReliable => 'Trải nghiệm ổn định và đáng tin cậy cho việc sử dụng hằng ngày';
+
+  @override
+  String get aboutFeatureThemes => 'Chế độ sáng và tối với bố cục thích ứng cho điện thoại và máy tính';
+
+  @override
+  String get aboutFeatureControls => 'Công cụ quản lý kết nối, tài khoản và cài đặt';
+
+  @override
+  String get aboutTechnologyTitle => 'Công nghệ sử dụng';
+
+  @override
+  String get aboutTechnologyBody => 'Trong phiên bản hiện tại, hạ tầng kết nối dựa trên dịch vụ Mozilla và mạng Fastly, việc đăng nhập thực hiện qua Firefox Account.';
+
+  @override
+  String get aboutOpenSourceBody => 'NOVA cũng sử dụng các công nghệ và thành phần từ những dự án mã nguồn mở khác; các ghi nhận tác giả và thông báo pháp lý của chúng được giữ nguyên.';
+
+  @override
+  String get aboutPrivacyTitle => 'Riêng tư và minh bạch';
+
+  @override
+  String get aboutPrivacyBody => 'NOVA VPN không phải sản phẩm chính thức của Mozilla và không có liên kết hay sự xác nhận chính thức từ Mozilla. Việc sử dụng Mozilla, Fastly và Firefox Account tuân theo điều khoản và chính sách của nhà cung cấp.';
+
+  @override
+  String get aboutPrivacyNote => 'NOVA VPN không cam kết ẩn danh hoàn toàn, không ghi nhật ký dữ liệu hoặc bảo mật 100%.';
+
+  @override
+  String get aboutDeveloperTitle => 'Nhà phát triển và phiên bản';
+
+  @override
+  String get aboutDeveloperLabel => 'Nhà phát triển';
+
+  @override
+  String get aboutLicenseLabel => 'Giấy phép';
 }

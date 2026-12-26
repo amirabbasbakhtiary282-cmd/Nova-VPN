@@ -10,7 +10,7 @@ class AppLocalizationsRu extends AppLocalizations {
   AppLocalizationsRu([String locale = 'ru']) : super(locale);
 
   @override
-  String get appTitle => 'amir webstudio vpn';
+  String get appTitle => 'NOVA VPN';
 
   @override
   String get navOverview => 'Обзор';
@@ -1309,7 +1309,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String updateDeniedMac(String version) {
-    return 'macOS не позволила приложению обновиться до версии $version. Разрешите amir webstudio vpn в System Settings › Privacy & Security › App Management или скачайте новую версию.';
+    return 'macOS не позволила приложению обновиться до версии $version. Разрешите NOVA VPN в System Settings › Privacy & Security › App Management или скачайте новую версию.';
   }
 
   @override
@@ -1763,7 +1763,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get tunBusy =>
-      'Режимом TUN пользуется другая копия amir webstudio vpn.';
+      'Режимом TUN пользуется другая копия NOVA VPN.';
 
   @override
   String get tunNoDriver =>
@@ -1790,11 +1790,11 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get tunInstallPrompt =>
-      'amir webstudio vpn хочет установить службу для режима TUN.';
+      'NOVA VPN хочет установить службу для режима TUN.';
 
   @override
   String get tunRemovePrompt =>
-      'amir webstudio vpn хочет удалить службу режима TUN.';
+      'NOVA VPN хочет удалить службу режима TUN.';
 
   @override
   String tunRemoveFailed(String error) {
@@ -2142,4 +2142,55 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get resetSettingsDone => 'Настройки сброшены';
+
+  @override
+  String get aboutTagline => 'Независимый VPN-клиент';
+
+  @override
+  String get aboutIntroTitle => 'О NOVA';
+
+  @override
+  String get aboutIntroBody => 'NOVA VPN — независимый VPN-клиент, созданный для простого, быстрого и надёжного подключения. Собственный интерфейс NOVA, современный дизайн, светлая и тёмная темы и инструменты управления подключениями упрощают использование VPN-сервиса.';
+
+  @override
+  String get aboutFeaturesTitle => 'Основные возможности';
+
+  @override
+  String get aboutFeatureSimple => 'Простая настройка и удобное управление VPN-подключением';
+
+  @override
+  String get aboutFeatureReliable => 'Стабильная и надёжная работа в повседневном использовании';
+
+  @override
+  String get aboutFeatureThemes => 'Светлая и тёмная темы и адаптивный интерфейс для телефона и компьютера';
+
+  @override
+  String get aboutFeatureControls => 'Инструменты для управления подключениями, аккаунтами и настройками';
+
+  @override
+  String get aboutTechnologyTitle => 'Используемые технологии';
+
+  @override
+  String get aboutTechnologyBody => 'В текущей версии инфраструктура подключения основана на сервисе Mozilla и сети Fastly, а вход выполняется через Firefox Account.';
+
+  @override
+  String get aboutOpenSourceBody => 'NOVA также использует технологии и компоненты других проектов с открытым кодом; их авторство и юридические уведомления сохранены.';
+
+  @override
+  String get aboutPrivacyTitle => 'Конфиденциальность и прозрачность';
+
+  @override
+  String get aboutPrivacyBody => 'NOVA VPN не является официальным продуктом Mozilla, не связан с ней и не имеет её официального одобрения. Использование Mozilla, Fastly и Firefox Account регулируется условиями и политиками их провайдеров.';
+
+  @override
+  String get aboutPrivacyNote => 'NOVA VPN не обещает полную анонимность, отсутствие журналирования данных или безопасность на 100%.';
+
+  @override
+  String get aboutDeveloperTitle => 'Разработчик и версия';
+
+  @override
+  String get aboutDeveloperLabel => 'Разработчик';
+
+  @override
+  String get aboutLicenseLabel => 'Лицензия';
 }

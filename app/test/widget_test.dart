@@ -535,7 +535,7 @@ void main() {
     for (final size in [const Size(320, 568), const Size(1000, 680)]) {
       tester.view.physicalSize = size;
       await tester.pumpAndSettle();
-      expect(find.text('amir webstudio vpn'), findsOneWidget);
+      expect(find.text('NOVA VPN'), findsOneWidget);
       expect(find.byType(AppLogo), findsOneWidget);
       expect(tester.takeException(), isNull);
     }
@@ -871,7 +871,7 @@ void main() {
     addTearDown(core.dispose);
     const rawError =
         "Mozilla's security check refused this sign-in from here. "
-        'Sign in with the browser in the Arman VPN app instead.';
+        'Sign in with the browser in the NOVA VPN app instead.';
     final state = SignInState.fromJson({
       'email': 'me@example.com',
       'step': SignInStep.failed,
@@ -3578,6 +3578,7 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.text('9.9'), findsOneWidget);
     expect(find.text('Check for updates'), findsWidgets);
+    expect(find.text('DEVELOPED by AmirAbbas Bakhtiary'), findsOneWidget);
 
     await tester.pumpWidget(const SizedBox());
     core.dispose();
@@ -4730,7 +4731,7 @@ void main() {
       // The reason macOS' prompt shows, in the app's language.
       expect(
         service.prompt,
-        'amir webstudio vpn wants to install the service for TUN mode.',
+        'NOVA VPN wants to install the service for TUN mode.',
       );
       expect(api.mode, 'tun');
       api.tun = {'state': 'on', 'installed': true};
@@ -4803,7 +4804,7 @@ void main() {
       expect(service.removals, 1);
       expect(
         service.prompt,
-        'amir webstudio vpn wants to remove the service for TUN mode.',
+        'NOVA VPN wants to remove the service for TUN mode.',
       );
       expect(find.text('The TUN service was removed.'), findsOneWidget);
       expect(api.tun?['installed'], isFalse);
@@ -5082,7 +5083,7 @@ void main() {
           'The TUN service is newer than this app. Update the app to use TUN mode.',
           null,
         ),
-        ('busy', 'Another copy of amir webstudio vpn is using TUN mode.', null),
+        ('busy', 'Another copy of NOVA VPN is using TUN mode.', null),
         (
           'no_driver',
           "The system's TUN driver isn't available. Restart the computer and try again.",

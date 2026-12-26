@@ -30,7 +30,7 @@ if ($AppVersion) { $version = $AppVersion }
 # app\windows\installer\arman-vpn.iss).
 $uninstallKey = 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Uninstall\{6F3A2C1E-9B4D-4E7A-8C21-5D0F7B9E4A63}_is1'
 $dir = (Get-ItemProperty $uninstallKey -ErrorAction SilentlyContinue).InstallLocation
-if (-not $dir) { throw 'Arman VPN is not installed for this user; run the Setup once' }
+if (-not $dir) { throw 'NOVA VPN is not installed for this user; run the Setup once' }
 $dir = $dir.TrimEnd('\')
 $appExe = "$dir\arman-vpn.exe"
 $dataDir = "$dir\user-data"

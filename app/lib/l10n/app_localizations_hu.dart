@@ -10,7 +10,7 @@ class AppLocalizationsHu extends AppLocalizations {
   AppLocalizationsHu([String locale = 'hu']) : super(locale);
 
   @override
-  String get appTitle => 'amir webstudio vpn';
+  String get appTitle => 'NOVA VPN';
 
   @override
   String get navOverview => 'Áttekintés';
@@ -1313,7 +1313,7 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String updateDeniedMac(String version) {
-    return 'A macOS nem engedte, hogy az alkalmazás frissítse magát a(z) $version verzióra. Engedélyezze az amir webstudio vpn-t itt: System Settings › Privacy & Security › App Management, vagy töltse le az új verziót.';
+    return 'A macOS nem engedte, hogy az alkalmazás frissítse magát a(z) $version verzióra. Engedélyezze az NOVA VPN-t itt: System Settings › Privacy & Security › App Management, vagy töltse le az új verziót.';
   }
 
   @override
@@ -1762,7 +1762,7 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get tunBusy =>
-      'Az amir webstudio vpn egy másik példánya használja a TUN módot.';
+      'Az NOVA VPN egy másik példánya használja a TUN módot.';
 
   @override
   String get tunNoDriver =>
@@ -1789,11 +1789,11 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get tunInstallPrompt =>
-      'Az amir webstudio vpn telepíteni szeretné a TUN mód szolgáltatását.';
+      'Az NOVA VPN telepíteni szeretné a TUN mód szolgáltatását.';
 
   @override
   String get tunRemovePrompt =>
-      'Az amir webstudio vpn el szeretné távolítani a TUN mód szolgáltatását.';
+      'Az NOVA VPN el szeretné távolítani a TUN mód szolgáltatását.';
 
   @override
   String tunRemoveFailed(String error) {
@@ -2140,4 +2140,55 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get resetSettingsDone => 'A beállítások visszaálltak';
+
+  @override
+  String get aboutTagline => 'Független VPN-kliens';
+
+  @override
+  String get aboutIntroTitle => 'A NOVA-ról';
+
+  @override
+  String get aboutIntroBody => 'A NOVA VPN egy független VPN-kliens, amely egyszerű, gyors és megbízható kapcsolódási élményt nyújt. A NOVA egyedi felülete, modern dizajnja, világos és sötét témája, valamint kapcsolódáskezelő eszközei egyszerűbbé teszik a VPN-szolgáltatás használatát.';
+
+  @override
+  String get aboutFeaturesTitle => 'Fő funkciók';
+
+  @override
+  String get aboutFeatureSimple => 'Egyszerű beállítás és áttekinthető VPN-kapcsolatkezelés';
+
+  @override
+  String get aboutFeatureReliable => 'Stabil és megbízható élmény a mindennapi használathoz';
+
+  @override
+  String get aboutFeatureThemes => 'Világos és sötét téma, reszponzív telefon- és asztali elrendezéssel';
+
+  @override
+  String get aboutFeatureControls => 'Eszközök a kapcsolatok, fiókok és beállítások kezeléséhez';
+
+  @override
+  String get aboutTechnologyTitle => 'Használt technológiák';
+
+  @override
+  String get aboutTechnologyBody => 'A jelenlegi verzióban a kapcsolat infrastruktúrája a Mozilla szolgáltatáson és a Fastly hálózaton alapul, a bejelentkezés pedig Firefox Accounttal történik.';
+
+  @override
+  String get aboutOpenSourceBody => 'A NOVA más nyílt forráskódú projektek technológiáit és komponenseit is használja; nevüket és jogi értesítéseiket megőrzi.';
+
+  @override
+  String get aboutPrivacyTitle => 'Adatvédelem és átláthatóság';
+
+  @override
+  String get aboutPrivacyBody => 'A NOVA VPN nem hivatalos Mozilla-termék, és nincs kapcsolata vagy hivatalos jóváhagyása a Mozillától. A Mozilla, a Fastly és a Firefox Account használata a szolgáltatók feltételeinek és szabályzatainak megfelelően történik.';
+
+  @override
+  String get aboutPrivacyNote => 'A NOVA VPN nem ígér teljes anonimitást, adatok naplózásának hiányát vagy 100%-os biztonságot.';
+
+  @override
+  String get aboutDeveloperTitle => 'Fejlesztő és verzió';
+
+  @override
+  String get aboutDeveloperLabel => 'Fejlesztő';
+
+  @override
+  String get aboutLicenseLabel => 'Licenc';
 }

@@ -5,13 +5,13 @@
 </div>
 <br>
 
-<p align="center"><img src="docs/images/logo.png" width="92" alt="amir webstudio vpn"></p>
+<p align="center"><img src="docs/images/logo.png" width="92" alt="NOVA VPN"></p>
 
-<h1 align="center">amir webstudio vpn</h1>
+<h1 align="center">NOVA VPN</h1>
 
 A visual fork of [Arman VPN](https://github.com/armanlife/arman-vpn-client) for Android, Windows, macOS and Linux. The new connection screen, menus, light and dark themes, and icons use the original VPN connection and routing logic. This independent project has no affiliation with Mozilla.
 
-<p align="center"><strong><a href="https://github.com/amir-nazarmohammadi/amir-webstudio-vpn/releases">Download amir webstudio vpn for Android, Windows, macOS and Linux</a></strong></p>
+<p align="center"><strong><a href="https://github.com/amir-nazarmohammadi/amir-webstudio-vpn/releases">Download NOVA VPN for Android, Windows, macOS and Linux</a></strong></p>
 
 The original app identifiers are unchanged. The Android signing certificate differs, so the APK cannot update an existing Arman VPN installation. Back up your data before switching. Use the releases above for manual updates. The download links in the original guide below deliver Arman VPN.
 

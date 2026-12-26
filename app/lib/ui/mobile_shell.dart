@@ -11,6 +11,7 @@ import 'format.dart';
 import 'announcement_panel.dart';
 import 'accounts_page.dart';
 import 'logs_page.dart';
+import 'nova.dart';
 import 'overview_page.dart';
 import 'reset_settings.dart';
 import 'servers_page.dart';
@@ -67,9 +68,11 @@ class _MobileShellState extends State<MobileShell> {
           listenable: widget.core,
           builder: (context, _) => Scaffold(
             appBar: AppBar(title: Text(title)),
-            body: SafeArea(
-              top: false,
-              child: OwnTopBar(child: _readable(page())),
+            body: NovaBackground(
+              child: SafeArea(
+                top: false,
+                child: OwnTopBar(child: _readable(page())),
+              ),
             ),
           ),
         ),
@@ -149,18 +152,20 @@ class _MobileShellState extends State<MobileShell> {
         if (!didPop) setState(() => _tab = 0);
       },
       child: Scaffold(
-        body: SafeArea(
-          // The home page's hero reaches under the status bar.
-          top: _tab != 0 || widget.noCore != null || widget.banner != null,
-          child: AnnouncementOverlay(
-            settings: settings,
-            onOpenUpdates: () =>
-                _push(l.checkUpdates, () => AboutPage(core: core)),
-            child: Column(
-              children: [
-                ?widget.banner,
-                Expanded(child: page),
-              ],
+        body: NovaBackground(
+          child: SafeArea(
+            // The home page's hero reaches under the status bar.
+            top: _tab != 0 || widget.noCore != null || widget.banner != null,
+            child: AnnouncementOverlay(
+              settings: settings,
+              onOpenUpdates: () =>
+                  _push(l.checkUpdates, () => AboutPage(core: core)),
+              child: Column(
+                children: [
+                  ?widget.banner,
+                  Expanded(child: page),
+                ],
+              ),
             ),
           ),
         ),

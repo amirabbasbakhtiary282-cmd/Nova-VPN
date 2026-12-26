@@ -10,7 +10,7 @@ class AppLocalizationsId extends AppLocalizations {
   AppLocalizationsId([String locale = 'id']) : super(locale);
 
   @override
-  String get appTitle => 'amir webstudio vpn';
+  String get appTitle => 'NOVA VPN';
 
   @override
   String get navOverview => 'Ringkasan';
@@ -1305,7 +1305,7 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String updateDeniedMac(String version) {
-    return 'macOS tidak mengizinkan aplikasi memperbarui dirinya ke versi $version. Izinkan amir webstudio vpn di System Settings › Privacy & Security › App Management, atau unduh versi baru.';
+    return 'macOS tidak mengizinkan aplikasi memperbarui dirinya ke versi $version. Izinkan NOVA VPN di System Settings › Privacy & Security › App Management, atau unduh versi baru.';
   }
 
   @override
@@ -1749,7 +1749,7 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get tunBusy =>
-      'Salinan lain amir webstudio vpn sedang memakai mode TUN.';
+      'Salinan lain NOVA VPN sedang memakai mode TUN.';
 
   @override
   String get tunNoDriver =>
@@ -1776,11 +1776,11 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get tunInstallPrompt =>
-      'amir webstudio vpn ingin memasang layanan untuk mode TUN.';
+      'NOVA VPN ingin memasang layanan untuk mode TUN.';
 
   @override
   String get tunRemovePrompt =>
-      'amir webstudio vpn ingin menghapus layanan mode TUN.';
+      'NOVA VPN ingin menghapus layanan mode TUN.';
 
   @override
   String tunRemoveFailed(String error) {
@@ -2124,4 +2124,55 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get resetSettingsDone => 'Pengaturan diatur ulang';
+
+  @override
+  String get aboutTagline => 'Klien VPN independen';
+
+  @override
+  String get aboutIntroTitle => 'Tentang NOVA';
+
+  @override
+  String get aboutIntroBody => 'NOVA VPN adalah klien VPN independen yang dirancang untuk pengalaman koneksi yang sederhana, cepat, dan andal. Antarmuka khas NOVA, desain modern, tema terang dan gelap, serta alat pengelolaan koneksi membuat penggunaan layanan VPN lebih mudah.';
+
+  @override
+  String get aboutFeaturesTitle => 'Fitur utama';
+
+  @override
+  String get aboutFeatureSimple => 'Pengaturan sederhana dan pengelolaan koneksi VPN yang mudah';
+
+  @override
+  String get aboutFeatureReliable => 'Pengalaman yang stabil dan andal untuk penggunaan sehari-hari';
+
+  @override
+  String get aboutFeatureThemes => 'Tema terang dan gelap dengan tata letak responsif untuk ponsel dan desktop';
+
+  @override
+  String get aboutFeatureControls => 'Alat untuk mengelola koneksi, akun, dan pengaturan';
+
+  @override
+  String get aboutTechnologyTitle => 'Teknologi yang digunakan';
+
+  @override
+  String get aboutTechnologyBody => 'Pada versi saat ini, infrastruktur koneksi berbasis layanan Mozilla dan jaringan Fastly, serta masuk melalui Firefox Account.';
+
+  @override
+  String get aboutOpenSourceBody => 'NOVA juga menggunakan teknologi dan komponen dari proyek open source lainnya; kredit dan pemberitahuan hukumnya tetap terjaga.';
+
+  @override
+  String get aboutPrivacyTitle => 'Privasi dan transparansi';
+
+  @override
+  String get aboutPrivacyBody => 'NOVA VPN bukan produk resmi Mozilla dan tidak berafiliasi atau didukung secara resmi oleh Mozilla. Penggunaan Mozilla, Fastly, dan Firefox Account tunduk pada ketentuan dan kebijakan penyedia masing-masing.';
+
+  @override
+  String get aboutPrivacyNote => 'NOVA VPN tidak menjanjikan anonimitas lengkap, tanpa pencatatan data, atau keamanan 100%.';
+
+  @override
+  String get aboutDeveloperTitle => 'Pengembang dan versi';
+
+  @override
+  String get aboutDeveloperLabel => 'Pengembang';
+
+  @override
+  String get aboutLicenseLabel => 'Lisensi';
 }

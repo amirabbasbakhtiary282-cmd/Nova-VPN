@@ -13,6 +13,7 @@ import '../platform.dart';
 import 'country_names.dart';
 import 'format.dart';
 import 'local_country_names.dart';
+import 'nova.dart';
 
 /// Where a Firefox Account is made: Mozilla's site.
 const firefoxAccountSignUpUrl = 'https://accounts.firefox.com/';
@@ -21,8 +22,8 @@ const firefoxAccountSignUpUrl = 'https://accounts.firefox.com/';
 const firefoxAccountSetPasswordUrl =
     'https://accounts.firefox.com/reset_password/';
 
-/// The program's logo, its tile (assets/logo.png, made by
-/// tool/app_icons.py), [size] logical pixels square.
+/// NOVA VPN's supplied logo, its tile (assets/logo.png), [size] logical
+/// pixels square.
 class AppLogo extends StatelessWidget {
   const AppLogo({super.key, required this.size});
 
@@ -76,16 +77,18 @@ class BrandHeader extends StatelessWidget {
 }
 
 /// Status colors that read in both themes.
-/// Download and upload wherever traffic is shown: a cool teal and a warm
-/// olive, told apart at a glance and quiet beside the app's blues.
+/// Download and upload wherever traffic is shown: ice cyan and violet,
+/// told apart at a glance and on the NOVA palette.
 /// Cloudflare WARP's orange, for what WARP does.
 const warpOrange = Color(0xFFF38020);
 
-const downloadColor = Color(0xFF00A3A8);
-const uploadColor = Color(0xFF9CAF00);
+const downloadColor = NovaColors.iceCyan;
+const uploadColor = NovaColors.violet;
 
 abstract final class StatusColors {
-  static const good = Color(0xFF22A06B);
+  /// Healthy status uses semantic mint, distinct from NOVA's Ice Cyan
+  /// traffic/highlight accent and Violet upload accent.
+  static const good = Color(0xFF2ED3B7);
   static const busy = Color(0xFFE2A400);
   static const bad = Color(0xFFE5484D);
   static const idle = Color(0xFF8B8D98);
@@ -214,15 +217,16 @@ String locationName(AppLocalizations l, String code, String name) =>
     ? l.recommendedLocation
     : countryName(l, code, name);
 
-/// The phone home's colors: a deep navy night and the state's light.
+/// The phone home's colors: the NOVA midnight ground and the state's
+/// light (ice cyan when connected, electric blue when idle).
 abstract final class Midnight {
-  static const top = Color(0xFF102A44);
-  static const bottom = Color(0xFF081422);
-  static const connected = Color(0xFF53EBC8);
+  static const top = Color(0xFF0E1830);
+  static const bottom = NovaColors.midnight;
+  static const connected = NovaColors.iceCyan;
   static const busy = Color(0xFFFFC16D);
   static const error = Color(0xFFFF8294);
-  static const idle = Color(0xFF78BBFF);
-  static const muted = Color(0xFFABC1D8);
+  static const idle = NovaColors.electricBlue;
+  static const muted = NovaColors.textMuted;
 }
 
 /// A dark theme for the phone's home and its navigation bar, with the
@@ -238,7 +242,8 @@ ThemeData midnightTheme(ThemeData base) {
         onSurface: Colors.white,
         onSurfaceVariant: Midnight.muted,
         primary: Midnight.idle,
-        secondaryContainer: const Color(0xFF173C50),
+        onPrimary: Midnight.bottom,
+        secondaryContainer: const Color(0xFF1B2A44),
         onSecondaryContainer: Midnight.connected,
       );
   return ThemeData(
@@ -683,52 +688,47 @@ class Panel extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
-    return Card(
-      margin: EdgeInsets.zero,
-      child: Padding(
-        padding: padding,
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            if (title != null) ...[
-              Row(
-                children: [
-                  if (icon != null) ...[
-                    DecoratedBox(
-                      decoration: BoxDecoration(
-                        color: theme.colorScheme.primary.withValues(
-                          alpha: 0.10,
-                        ),
-                        borderRadius: BorderRadius.circular(9),
-                      ),
-                      child: Padding(
-                        padding: const EdgeInsets.all(6),
-                        child: Icon(
-                          icon,
-                          size: 18,
-                          color: theme.colorScheme.primary,
-                        ),
-                      ),
+    return GlassPanel(
+      padding: padding,
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          if (title != null) ...[
+            Row(
+              children: [
+                if (icon != null) ...[
+                  DecoratedBox(
+                    decoration: BoxDecoration(
+                      color: theme.colorScheme.primary.withValues(alpha: 0.12),
+                      borderRadius: BorderRadius.circular(9),
                     ),
-                    const SizedBox(width: 8),
-                  ],
-                  Expanded(
-                    child: Text(
-                      title!,
-                      style: theme.textTheme.labelLarge?.copyWith(
-                        color: theme.colorScheme.onSurface,
-                        fontWeight: FontWeight.w700,
+                    child: Padding(
+                      padding: const EdgeInsets.all(6),
+                      child: Icon(
+                        icon,
+                        size: 18,
+                        color: theme.colorScheme.primary,
                       ),
                     ),
                   ),
-                  ?trailing,
+                  const SizedBox(width: 8),
                 ],
-              ),
-              const SizedBox(height: 14),
-            ],
-            child,
+                Expanded(
+                  child: Text(
+                    title!,
+                    style: theme.textTheme.labelLarge?.copyWith(
+                      color: theme.colorScheme.onSurface,
+                      fontWeight: FontWeight.w700,
+                    ),
+                  ),
+                ),
+                ?trailing,
+              ],
+            ),
+            const SizedBox(height: 14),
           ],
-        ),
+          child,
+        ],
       ),
     );
   }
@@ -819,6 +819,7 @@ class Pill extends StatelessWidget {
       decoration: BoxDecoration(
         color: c.withValues(alpha: 0.12),
         borderRadius: BorderRadius.circular(999),
+        border: Border.all(color: c.withValues(alpha: 0.22)),
       ),
       child: Row(
         mainAxisSize: MainAxisSize.min,

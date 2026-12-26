@@ -90,7 +90,7 @@ jobs:
           set -euo pipefail
           base="https://github.com/$GITHUB_REPOSITORY/releases/download/$TAG/Amir-Webstudio-VPN"
           cat > notes.md <<EOF
-          ## دانلود amir webstudio vpn
+          ## دانلود NOVA VPN
 
           | سیستم‌عامل | فایل مناسب |
           | --- | --- |
@@ -109,4 +109,4 @@ jobs:
           [Build log](https://github.com/$GITHUB_REPOSITORY/actions/runs/$RUN_ID) · [Source](https://github.com/$GITHUB_REPOSITORY/tree/$REV)
           EOF
           gh release create "$TAG" assets/* --repo "$GITHUB_REPOSITORY" --draft \
-            --target "$REV" --title "amir webstudio vpn $VERSION" --notes-file notes.md
+            --target "$REV" --title "NOVA VPN $VERSION" --notes-file notes.md

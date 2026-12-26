@@ -28,10 +28,10 @@ import (
 type program struct{ description, name string }
 
 var programs = map[string]program{
-	"core": {"amir webstudio vpn Core", "arman-vpn-core"},
+	"core": {"NOVA VPN Core", "arman-vpn-core"},
 	// The administrator prompt shows this description when the app
 	// installs the service.
-	"tun": {"amir webstudio vpn TUN", "arman-vpn-tun"},
+	"tun": {"NOVA VPN TUN", "arman-vpn-tun"},
 }
 
 func main() {
@@ -67,7 +67,7 @@ func run(p program) error {
 	vi.SetFileVersion(release)
 	vi.SetProductVersion(release)
 	for key, value := range map[string]string{
-		winversion.ProductName:      "amir webstudio vpn",
+		winversion.ProductName:      "NOVA VPN",
 		winversion.FileDescription:  p.description,
 		winversion.OriginalFilename: p.name + ".exe",
 		winversion.InternalName:     p.name,

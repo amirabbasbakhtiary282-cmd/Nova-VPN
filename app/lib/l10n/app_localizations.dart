@@ -123,7 +123,7 @@ abstract class AppLocalizations {
   /// No description provided for @appTitle.
   ///
   /// In en, this message translates to:
-  /// **'amir webstudio vpn'**
+  /// **'NOVA VPN'**
   String get appTitle;
 
   /// No description provided for @navOverview.
@@ -2361,7 +2361,7 @@ abstract class AppLocalizations {
   /// No description provided for @updateDeniedMac.
   ///
   /// In en, this message translates to:
-  /// **'macOS didn\'t let the app update itself to version {version}. Allow amir webstudio vpn in System Settings › Privacy & Security › App Management, or download the new version.'**
+  /// **'macOS didn\'t let the app update itself to version {version}. Allow NOVA VPN in System Settings › Privacy & Security › App Management, or download the new version.'**
   String updateDeniedMac(String version);
 
   /// No description provided for @repoNotSet.
@@ -3039,7 +3039,7 @@ abstract class AppLocalizations {
   /// No description provided for @tunBusy.
   ///
   /// In en, this message translates to:
-  /// **'Another copy of amir webstudio vpn is using TUN mode.'**
+  /// **'Another copy of NOVA VPN is using TUN mode.'**
   String get tunBusy;
 
   /// No description provided for @tunNoDriver.
@@ -3087,13 +3087,13 @@ abstract class AppLocalizations {
   /// macOS: the reason its administrator password prompt shows when the app installs the TUN mode's service.
   ///
   /// In en, this message translates to:
-  /// **'amir webstudio vpn wants to install the service for TUN mode.'**
+  /// **'NOVA VPN wants to install the service for TUN mode.'**
   String get tunInstallPrompt;
 
   /// macOS: the reason its administrator password prompt shows when the app removes the TUN mode's service while the service does not run.
   ///
   /// In en, this message translates to:
-  /// **'amir webstudio vpn wants to remove the service for TUN mode.'**
+  /// **'NOVA VPN wants to remove the service for TUN mode.'**
   String get tunRemovePrompt;
 
   /// No description provided for @tunRemoveFailed.
@@ -3737,6 +3737,108 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Settings reset'**
   String get resetSettingsDone;
+
+  /// No description provided for @aboutTagline.
+  ///
+  /// In en, this message translates to:
+  /// **'Independent VPN client'**
+  String get aboutTagline;
+
+  /// No description provided for @aboutIntroTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'About NOVA'**
+  String get aboutIntroTitle;
+
+  /// No description provided for @aboutIntroBody.
+  ///
+  /// In en, this message translates to:
+  /// **'NOVA VPN is an independent VPN client designed for a simple, fast, and reliable connection experience. Its dedicated NOVA interface, modern design, light and dark themes, and connection-management tools make using a VPN service easier.'**
+  String get aboutIntroBody;
+
+  /// No description provided for @aboutFeaturesTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Key features'**
+  String get aboutFeaturesTitle;
+
+  /// No description provided for @aboutFeatureSimple.
+  ///
+  /// In en, this message translates to:
+  /// **'Simple setup and straightforward VPN connection management'**
+  String get aboutFeatureSimple;
+
+  /// No description provided for @aboutFeatureReliable.
+  ///
+  /// In en, this message translates to:
+  /// **'A steady, dependable experience for everyday use'**
+  String get aboutFeatureReliable;
+
+  /// No description provided for @aboutFeatureThemes.
+  ///
+  /// In en, this message translates to:
+  /// **'Light and dark themes with a responsive phone and desktop layout'**
+  String get aboutFeatureThemes;
+
+  /// No description provided for @aboutFeatureControls.
+  ///
+  /// In en, this message translates to:
+  /// **'Tools for managing connections, accounts, and settings'**
+  String get aboutFeatureControls;
+
+  /// No description provided for @aboutTechnologyTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Technologies used'**
+  String get aboutTechnologyTitle;
+
+  /// No description provided for @aboutTechnologyBody.
+  ///
+  /// In en, this message translates to:
+  /// **'In the current version, the connection infrastructure is based on the Mozilla service and Fastly's network, and signing in is done through Firefox Account.'**
+  String get aboutTechnologyBody;
+
+  /// No description provided for @aboutOpenSourceBody.
+  ///
+  /// In en, this message translates to:
+  /// **'NOVA also uses technologies and components from other open-source projects. Credit and legal notices for them are preserved.'**
+  String get aboutOpenSourceBody;
+
+  /// No description provided for @aboutPrivacyTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Privacy and transparency'**
+  String get aboutPrivacyTitle;
+
+  /// No description provided for @aboutPrivacyBody.
+  ///
+  /// In en, this message translates to:
+  /// **'NOVA VPN is not an official Mozilla product and has no affiliation with or endorsement from Mozilla. Use of Mozilla, Fastly, and Firefox Account is subject to their providers' terms and policies.'**
+  String get aboutPrivacyBody;
+
+  /// No description provided for @aboutPrivacyNote.
+  ///
+  /// In en, this message translates to:
+  /// **'NOVA VPN does not promise complete anonymity, no data logging, or 100% security.'**
+  String get aboutPrivacyNote;
+
+  /// No description provided for @aboutDeveloperTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Developer and version'**
+  String get aboutDeveloperTitle;
+
+  /// No description provided for @aboutDeveloperLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Developer'**
+  String get aboutDeveloperLabel;
+
+  /// No description provided for @aboutLicenseLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'License'**
+  String get aboutLicenseLabel;
 }
 
 class _AppLocalizationsDelegate

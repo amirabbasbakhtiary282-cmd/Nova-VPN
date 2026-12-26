@@ -1,69 +1,70 @@
-/* amir webstudio vpn dashboard. Dark by default; light follows the system or the
+/* NOVA VPN dashboard. Dark by default; light follows the system or the
    theme switch (data-theme on <html>). */
 :root {
-  --bg: #081423;
-  --bg-grad: radial-gradient(1200px 600px at 85% -10%, rgba(60, 151, 255, .10), transparent 60%),
-             radial-gradient(900px 500px at -10% 110%, rgba(35, 213, 191, .07), transparent 60%);
-  --surface: #0e2033;
-  --surface-2: #142940;
-  --surface-3: #1b354e;
-  --border: #21374a;
-  --border-strong: #31506b;
-  --text: #e7e9f0;
-  --muted: #a3b8cc;
-  --faint: #5d667b;
-  --accent: #65b5ff;
-  --accent-2: #55f1d1;
-  --accent-soft: rgba(60, 151, 255, .14);
-  --on-accent: #081423;
-  --ok: #34d399;
-  --ok-soft: rgba(52, 211, 153, .13);
-  --sleep: #a5b4fc;
-  --sleep-soft: rgba(165, 180, 252, .13);
+  /* NOVA VPN: Midnight Black, Glass Navy, Electric Blue, Ice Cyan and Violet. */
+  --bg: #080D18;
+  --bg-grad: radial-gradient(1200px 600px at 85% -10%, rgba(37, 139, 255, .16), transparent 60%),
+             radial-gradient(900px 500px at -10% 110%, rgba(155, 140, 255, .10), transparent 60%);
+  --surface: rgba(21, 30, 48, .82);
+  --surface-2: rgba(21, 30, 48, .94);
+  --surface-3: #1B2A44;
+  --border: rgba(101, 199, 255, .16);
+  --border-strong: rgba(101, 199, 255, .28);
+  --text: #F2F8FF;
+  --muted: #9FB3C8;
+  --faint: #71849A;
+  --accent: #258BFF;
+  --accent-2: #65C7FF;
+  --accent-soft: rgba(37, 139, 255, .16);
+  --on-accent: #080D18;
+  --ok: #2ED3B7;
+  --ok-soft: rgba(46, 211, 183, .13);
+  --sleep: #9B8CFF;
+  --sleep-soft: rgba(155, 140, 255, .13);
   --warn: #fbbf24;
   --warn-soft: rgba(251, 191, 36, .13);
   --alert: #fb923c;
   --alert-soft: rgba(251, 146, 60, .14);
   --bad: #f87171;
   --bad-soft: rgba(248, 113, 113, .13);
-  --info: #60a5fa;
-  --bar: #222837;
-  --shadow: 0 1px 0 rgba(255, 255, 255, .03) inset, 0 8px 24px rgba(0, 0, 0, .25);
-  --radius: 14px;
+  --info: #65C7FF;
+  --bar: #151E30;
+  --shadow: 0 1px 0 rgba(255, 255, 255, .05) inset, 0 8px 24px rgba(0, 0, 0, .32);
+  --radius: 18px;
   --radius-sm: 9px;
   --sans: "Inter", "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
   --mono: "JetBrains Mono", "Cascadia Mono", ui-monospace, Consolas, Menlo, monospace;
-  --gradient: linear-gradient(135deg, #55f1d1 0%, #47c7ef 52%, #65b5ff 100%);
+  --gradient: linear-gradient(135deg, #65C7FF 0%, #258BFF 52%, #9B8CFF 100%);
   color-scheme: dark;
 }
 :root[data-theme="light"] {
-  --bg: #f1f7fc;
-  --bg-grad: radial-gradient(1200px 600px at 85% -10%, rgba(60, 151, 255, .10), transparent 60%),
-             radial-gradient(900px 500px at -10% 110%, rgba(35, 213, 191, .06), transparent 60%);
-  --surface: #ffffff;
-  --surface-2: #f7f8fb;
-  --surface-3: #eef0f5;
-  --border: #e3e6ee;
-  --border-strong: #d3d8e3;
-  --text: #141824;
-  --muted: #5e667a;
-  --faint: #9aa2b4;
-  --accent: #135fbe;
-  --on-accent: #ffffff;
-  --accent-2: #007869;
-  --accent-soft: rgba(19, 95, 190, .10);
-  --ok: #0f9d6b;
-  --ok-soft: rgba(15, 157, 107, .10);
-  --sleep: #6366f1;
-  --sleep-soft: rgba(99, 102, 241, .10);
+  --bg: #EEF4FB;
+  --bg-grad: radial-gradient(1200px 600px at 85% -10%, rgba(37, 139, 255, .10), transparent 60%),
+             radial-gradient(900px 500px at -10% 110%, rgba(155, 140, 255, .06), transparent 60%);
+  --surface: rgba(255, 255, 255, .88);
+  --surface-2: #F7FAFD;
+  --surface-3: #E6F0FF;
+  --border: #D3E3F2;
+  --border-strong: #B9D5EE;
+  --text: #0B1B2E;
+  --muted: #4A6076;
+  --faint: #7890A6;
+  --accent: #1B6FE0;
+  --on-accent: #FFFFFF;
+  --accent-2: #258BFF;
+  --accent-soft: rgba(37, 139, 255, .12);
+  --ok: #0E8F7A;
+  --ok-soft: rgba(14, 143, 122, .10);
+  --sleep: #9B8CFF;
+  --sleep-soft: rgba(155, 140, 255, .10);
   --warn: #b7791f;
   --warn-soft: rgba(183, 121, 31, .12);
   --alert: #c2410c;
   --alert-soft: rgba(234, 88, 12, .10);
   --bad: #dc3d3d;
   --bad-soft: rgba(220, 61, 61, .10);
-  --info: #2563eb;
-  --bar: #e8eaf1;
+  --info: #258BFF;
+  --bar: #E8F0FA;
   --shadow: 0 1px 2px rgba(16, 24, 40, .05), 0 6px 20px rgba(16, 24, 40, .06);
   color-scheme: light;
 }
@@ -329,11 +330,14 @@ main { padding: .5rem 2rem 2.5rem; max-width: 1280px; width: 100%; }
 
 /* --------------------------------------------------------------- cards */
 .card {
-  background: var(--surface);
+  background:
+    linear-gradient(135deg, rgba(255, 255, 255, .045), transparent 45%),
+    var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius);
   padding: 1.15rem 1.25rem;
   box-shadow: var(--shadow);
+  backdrop-filter: blur(14px);
 }
 .card-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; margin-bottom: .9rem; }
 .link { font-size: .84rem; font-weight: 550; }

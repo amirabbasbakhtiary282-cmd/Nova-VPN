@@ -9,6 +9,7 @@ import '../core/core_controller.dart';
 import '../core/models.dart';
 import '../l10n/app_localizations.dart';
 import 'format.dart';
+import 'nova.dart';
 import 'widgets.dart';
 
 /// The proxy's connections, as the core lists them (memory only): the open
@@ -220,9 +221,8 @@ class _ConnectionsViewState extends State<ConnectionsView> {
         ),
         const SizedBox(height: 16),
         Expanded(
-          child: Card(
-            margin: EdgeInsets.zero,
-            clipBehavior: Clip.antiAlias,
+          child: GlassPanel(
+            padding: EdgeInsets.zero,
             child: visible.isEmpty
                 ? Center(child: Text(l.connectionsEmpty))
                 : LayoutBuilder(
@@ -364,7 +364,7 @@ class _Row extends StatelessWidget {
     final muted = _mono.copyWith(color: theme.colorScheme.onSurfaceVariant);
     final (label, color) = switch (c.route) {
       'vpn' => (l.connRouteVpn, StatusColors.good),
-      'direct' => (l.connRouteDirect, const Color(0xFF3E8AF0)),
+      'direct' => (l.connRouteDirect, NovaColors.electricBlue),
       'warp' => (l.connRouteWarp, const Color(0xFFF38020)),
       'blocked' => (l.connRouteBlocked, StatusColors.idle),
       'port' => (l.connRoutePort, StatusColors.busy),
@@ -386,6 +386,7 @@ class _Row extends StatelessWidget {
           decoration: BoxDecoration(
             color: color.withValues(alpha: 0.14),
             borderRadius: BorderRadius.circular(6),
+            border: Border.all(color: color.withValues(alpha: 0.24)),
           ),
           child: _oneLine(
             label,

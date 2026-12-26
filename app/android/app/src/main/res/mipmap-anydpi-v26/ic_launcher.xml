@@ -1,8 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- The launcher icon on Android 8+: the symbol over navy;
-     the launcher crops both layers to its own shape. On Android 13+
-     with themed icons, the monochrome layer in the theme's colors.
-     Made by tool/app_icons.py. -->
+<!-- NOVA VPN on Android 8+: the supplied mark over Midnight Black.
+     On Android 13+ with themed icons, the shield/star monochrome layer
+     uses the theme's colors. -->
 <adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
     <background android:drawable="@mipmap/ic_launcher_background" />
     <foreground android:drawable="@mipmap/ic_launcher_foreground" />
