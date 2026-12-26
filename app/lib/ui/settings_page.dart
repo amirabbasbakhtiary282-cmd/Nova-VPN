@@ -17,6 +17,7 @@ import 'bypass_apps_page.dart';
 import 'connection_mode.dart';
 import 'data_usage.dart';
 import 'format.dart';
+import 'nova.dart';
 import 'port_dialog.dart';
 import 'relay_test_dialog.dart';
 import 'reset_settings.dart';
@@ -261,9 +262,8 @@ class SettingsGroup extends StatelessWidget {
             ),
           ),
         ),
-        Card(
-          margin: EdgeInsets.zero,
-          clipBehavior: Clip.antiAlias,
+        GlassPanel(
+          padding: EdgeInsets.zero,
           child: Column(
             children: [
               for (var i = 0; i < tiles.length; i++) ...[

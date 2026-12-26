@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- NOVA VPN's visual ground; no functional Android settings live here. -->
+    <color name="nova_midnight">#080D18</color>
+    <color name="nova_glass_navy">#151E30</color>
+    <color name="nova_light">#EEF4FB</color>
+</resources>

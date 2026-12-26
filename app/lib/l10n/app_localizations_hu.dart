@@ -10,7 +10,7 @@ class AppLocalizationsHu extends AppLocalizations {
   AppLocalizationsHu([String locale = 'hu']) : super(locale);
 
   @override
-  String get appTitle => 'amir webstudio vpn';
+  String get appTitle => 'NOVA VPN';
 
   @override
   String get navOverview => 'Áttekintés';
@@ -1313,7 +1313,7 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String updateDeniedMac(String version) {
-    return 'A macOS nem engedte, hogy az alkalmazás frissítse magát a(z) $version verzióra. Engedélyezze az amir webstudio vpn-t itt: System Settings › Privacy & Security › App Management, vagy töltse le az új verziót.';
+    return 'A macOS nem engedte, hogy az alkalmazás frissítse magát a(z) $version verzióra. Engedélyezze az NOVA VPN-t itt: System Settings › Privacy & Security › App Management, vagy töltse le az új verziót.';
   }
 
   @override
@@ -1762,7 +1762,7 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get tunBusy =>
-      'Az amir webstudio vpn egy másik példánya használja a TUN módot.';
+      'Az NOVA VPN egy másik példánya használja a TUN módot.';
 
   @override
   String get tunNoDriver =>
@@ -1789,11 +1789,11 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get tunInstallPrompt =>
-      'Az amir webstudio vpn telepíteni szeretné a TUN mód szolgáltatását.';
+      'Az NOVA VPN telepíteni szeretné a TUN mód szolgáltatását.';
 
   @override
   String get tunRemovePrompt =>
-      'Az amir webstudio vpn el szeretné távolítani a TUN mód szolgáltatását.';
+      'Az NOVA VPN el szeretné távolítani a TUN mód szolgáltatását.';
 
   @override
   String tunRemoveFailed(String error) {

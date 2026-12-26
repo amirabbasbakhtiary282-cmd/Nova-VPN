@@ -628,7 +628,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           if [ "${{ steps.bridge.outputs.bridge }}" = true ]; then
-            echo "This pre-release only brings the apps of version 1.0.14 and earlier up to date, under the file names they look for. To download Arman VPN, take the [latest release](https://github.com/$GITHUB_REPOSITORY/releases/latest)." > notes.md
+            echo "This pre-release only brings the apps of version 1.0.14 and earlier up to date, under the file names they look for. To download NOVA VPN, take the [latest release](https://github.com/$GITHUB_REPOSITORY/releases/latest)." > notes.md
             pre=--prerelease
           else
             bash scripts/release-notes.sh > notes.md
@@ -636,5 +636,5 @@ jobs:
           fi
           gh release create "$GITHUB_REF_NAME" release/* $pre \
             --repo "$GITHUB_REPOSITORY" \
-            --title "Arman VPN ${{ needs.test.outputs.version }}" \
+            --title "NOVA VPN ${{ needs.test.outputs.version }}" \
             --notes-file notes.md

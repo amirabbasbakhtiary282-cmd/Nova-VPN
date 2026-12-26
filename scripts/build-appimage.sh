@@ -83,7 +83,7 @@ chmod 0755 "$dir/AppRun"
 cat >"$dir/com.arman.firefoxvpn.desktop" <<'EOF'
 [Desktop Entry]
 Type=Application
-Name=amir webstudio vpn
+Name=NOVA VPN
 Comment=Free VPN through Mozilla's servers
 Exec=arman-vpn
 Icon=arman-vpn

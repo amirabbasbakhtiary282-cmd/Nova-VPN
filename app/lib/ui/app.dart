@@ -16,6 +16,7 @@ import 'focus_ring.dart';
 import 'format.dart';
 import 'logs_page.dart';
 import 'mobile_shell.dart';
+import 'nova.dart';
 import 'overview_page.dart';
 import 'port_dialog.dart';
 import 'servers_page.dart';
@@ -24,27 +25,34 @@ import 'still_when_hidden.dart';
 import 'welcome_page.dart';
 import 'widgets.dart';
 
+/// The NOVA theme: Liquid Glass on the midnight ground. Dark is the
+/// identity (glass navy panels over Midnight Black); light keeps the
+/// same accents on a pale blue ground so both read well.
 ThemeData _theme(Brightness brightness, Locale locale) {
   final dark = brightness == Brightness.dark;
   final scheme =
       ColorScheme.fromSeed(
-        seedColor: const Color(0xFF1E72C9),
+        seedColor: NovaColors.electricBlue,
         brightness: brightness,
       ).copyWith(
-        primary: dark ? Midnight.idle : const Color(0xFF115CB0),
-        onPrimary: dark ? Midnight.bottom : Colors.white,
+        primary: dark ? NovaColors.electricBlue : const Color(0xFF1B6FE0),
+        onPrimary: dark ? NovaColors.midnight : Colors.white,
         secondaryContainer: dark
-            ? const Color(0xFF173C50)
-            : const Color(0xFFDBF1FA),
+            ? const Color(0xFF1B2A44)
+            : const Color(0xFFDCEEFF),
         onSecondaryContainer: dark
-            ? Midnight.connected
-            : const Color(0xFF005D73),
-        surface: dark ? const Color(0xFF0F2032) : Colors.white,
-        onSurface: dark ? const Color(0xFFEAF5FF) : const Color(0xFF10263B),
-        onSurfaceVariant: dark ? Midnight.muted : const Color(0xFF486078),
+            ? NovaColors.iceCyan
+            : const Color(0xFF0B4F8A),
+        // The glass fill: translucent glass navy at night, translucent
+        // white by day, so panels read as glass over the ground.
+        surface: dark
+            ? NovaColors.glassNavy.withValues(alpha: 0.82)
+            : Colors.white.withValues(alpha: 0.88),
+        onSurface: dark ? NovaColors.textPrimary : const Color(0xFF0B1B2E),
+        onSurfaceVariant: dark ? NovaColors.textMuted : const Color(0xFF4A6076),
         outlineVariant: dark
-            ? const Color(0xFF294157)
-            : const Color(0xFFD9E5EE),
+            ? NovaColors.borderHue.withValues(alpha: 0.16)
+            : const Color(0xFFD3E3F2),
       );
   // Bundled Inter for English, Vazirmatn for Persian and Arabic, and the
   // platform's typography for the remaining languages.
@@ -52,14 +60,34 @@ ThemeData _theme(Brightness brightness, Locale locale) {
   final theme = ThemeData(
     colorScheme: scheme,
     fontFamily: font,
-    scaffoldBackgroundColor: dark ? Midnight.bottom : const Color(0xFFF2F7FB),
+    scaffoldBackgroundColor: dark
+        ? NovaColors.midnight
+        : const Color(0xFFEEF4FB),
     cardTheme: CardThemeData(
-      elevation: 0,
+      elevation: 2,
+      shadowColor: Colors.black.withValues(alpha: dark ? 0.35 : 0.12),
       color: scheme.surface,
       shape: RoundedRectangleBorder(
         borderRadius: BorderRadius.circular(20),
         side: BorderSide(color: scheme.outlineVariant),
       ),
+    ),
+    appBarTheme: AppBarTheme(
+      backgroundColor: Colors.transparent,
+      surfaceTintColor: Colors.transparent,
+      elevation: 0,
+      foregroundColor: scheme.onSurface,
+    ),
+    snackBarTheme: SnackBarThemeData(
+      behavior: SnackBarBehavior.floating,
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.circular(14),
+        side: BorderSide(color: scheme.outlineVariant),
+      ),
+      backgroundColor: dark
+          ? NovaColors.glassNavy.withValues(alpha: 0.96)
+          : const Color(0xFF0B1B2E),
+      contentTextStyle: const TextStyle(color: Colors.white),
     ),
   );
   return theme.copyWith(
@@ -95,7 +123,9 @@ ThemeData _theme(Brightness brightness, Locale locale) {
       }),
     ),
     navigationRailTheme: NavigationRailThemeData(
-      backgroundColor: dark ? const Color(0xFF0B192B) : Colors.white,
+      backgroundColor: dark
+          ? NovaColors.midnight.withValues(alpha: 0.92)
+          : Colors.white.withValues(alpha: 0.92),
       indicatorColor: scheme.secondaryContainer,
       indicatorShape: RoundedRectangleBorder(
         borderRadius: BorderRadius.circular(16),
@@ -367,52 +397,54 @@ class _ShellState extends State<Shell> {
         );
       }
       return Scaffold(
-        body: AnnouncementOverlay(
-          settings: widget.settings,
-          onOpenUpdates: () => setState(() => _page = _Page.about),
-          child: Row(
-            children: [
-              NavigationRail(
-                selectedIndex: pages.indexOf(page),
-                onDestinationSelected: select,
-                // Icons with their names beside them.
-                extended: true,
-                minExtendedWidth: 206,
-                leading: Padding(
-                  padding: const EdgeInsets.fromLTRB(12, 24, 12, 24),
-                  child: const SizedBox(
-                    width: 182,
-                    child: BrandHeader(compact: true),
-                  ),
-                ),
-                destinations: [
-                  for (final (icon, selected, label) in items)
-                    NavigationRailDestination(
-                      icon: icon,
-                      selectedIcon: selected,
-                      label: Text(label),
+        body: NovaBackground(
+          child: AnnouncementOverlay(
+            settings: widget.settings,
+            onOpenUpdates: () => setState(() => _page = _Page.about),
+            child: Row(
+              children: [
+                NavigationRail(
+                  selectedIndex: pages.indexOf(page),
+                  onDestinationSelected: select,
+                  // Icons with their names beside them.
+                  extended: true,
+                  minExtendedWidth: 206,
+                  leading: Padding(
+                    padding: const EdgeInsets.fromLTRB(12, 24, 12, 24),
+                    child: const SizedBox(
+                      width: 182,
+                      child: BrandHeader(compact: true),
                     ),
-                ],
-                // The traffic at the bottom of the menu; in a short window the
-                // pages above it scroll rather than run under it.
-                trailing: _TrafficPanel(traffic: status?.traffic),
-                trailingAtBottom: true,
-                scrollable: true,
-              ),
-              // A maximized window: the pages stay as wide as reads well; the
-              // home page, centered by itself, keeps its colors to the edges.
-              Expanded(
-                child: page == _Page.overview || status == null
-                    ? content
-                    : Align(
-                        alignment: Alignment.topCenter,
-                        child: ConstrainedBox(
-                          constraints: const BoxConstraints(maxWidth: 1000),
-                          child: content,
-                        ),
+                  ),
+                  destinations: [
+                    for (final (icon, selected, label) in items)
+                      NavigationRailDestination(
+                        icon: icon,
+                        selectedIcon: selected,
+                        label: Text(label),
                       ),
-              ),
-            ],
+                  ],
+                  // The traffic at the bottom of the menu; in a short window the
+                  // pages above it scroll rather than run under it.
+                  trailing: _TrafficPanel(traffic: status?.traffic),
+                  trailingAtBottom: true,
+                  scrollable: true,
+                ),
+                // A maximized window: the pages stay as wide as reads well; the
+                // home page, centered by itself, keeps its colors to the edges.
+                Expanded(
+                  child: page == _Page.overview || status == null
+                      ? content
+                      : Align(
+                          alignment: Alignment.topCenter,
+                          child: ConstrainedBox(
+                            constraints: const BoxConstraints(maxWidth: 1000),
+                            child: content,
+                          ),
+                        ),
+                ),
+              ],
+            ),
           ),
         ),
       );
@@ -478,10 +510,10 @@ class _TrafficPanelState extends State<_TrafficPanel> {
       child: Container(
         width: 182,
         padding: const EdgeInsets.fromLTRB(12, 10, 12, 12),
-        decoration: BoxDecoration(
-          color: theme.colorScheme.primary.withValues(alpha: 0.055),
-          border: Border.all(color: theme.colorScheme.outlineVariant),
-          borderRadius: BorderRadius.circular(18),
+        decoration: novaGlassDecoration(
+          theme.colorScheme,
+          dark: theme.brightness == Brightness.dark,
+          radius: 18,
         ),
         child: Column(
           mainAxisSize: MainAxisSize.min,

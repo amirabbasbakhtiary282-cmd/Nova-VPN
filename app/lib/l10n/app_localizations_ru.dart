@@ -10,7 +10,7 @@ class AppLocalizationsRu extends AppLocalizations {
   AppLocalizationsRu([String locale = 'ru']) : super(locale);
 
   @override
-  String get appTitle => 'amir webstudio vpn';
+  String get appTitle => 'NOVA VPN';
 
   @override
   String get navOverview => 'Обзор';
@@ -1309,7 +1309,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String updateDeniedMac(String version) {
-    return 'macOS не позволила приложению обновиться до версии $version. Разрешите amir webstudio vpn в System Settings › Privacy & Security › App Management или скачайте новую версию.';
+    return 'macOS не позволила приложению обновиться до версии $version. Разрешите NOVA VPN в System Settings › Privacy & Security › App Management или скачайте новую версию.';
   }
 
   @override
@@ -1763,7 +1763,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get tunBusy =>
-      'Режимом TUN пользуется другая копия amir webstudio vpn.';
+      'Режимом TUN пользуется другая копия NOVA VPN.';
 
   @override
   String get tunNoDriver =>
@@ -1790,11 +1790,11 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get tunInstallPrompt =>
-      'amir webstudio vpn хочет установить службу для режима TUN.';
+      'NOVA VPN хочет установить службу для режима TUN.';
 
   @override
   String get tunRemovePrompt =>
-      'amir webstudio vpn хочет удалить службу режима TUN.';
+      'NOVA VPN хочет удалить службу режима TUN.';
 
   @override
   String tunRemoveFailed(String error) {

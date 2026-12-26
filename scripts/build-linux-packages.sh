@@ -47,7 +47,7 @@ rm -f "$work/arman-vpn/firefox-vpn" "$work/arman-vpn/core/firefox-vpn-core"
 cat >"$work/com.arman.firefoxvpn.desktop" <<'EOF'
 [Desktop Entry]
 Type=Application
-Name=amir webstudio vpn
+Name=NOVA VPN
 Comment=Free VPN through Mozilla's servers
 Exec=/opt/arman-vpn/arman-vpn
 Icon=arman-vpn
@@ -92,7 +92,7 @@ platform: linux
 version: $version
 section: net
 priority: optional
-maintainer: Arman VPN <33343170+armanlife@users.noreply.github.com>
+maintainer: NOVA VPN <33343170+armanlife@users.noreply.github.com>
 vendor: Amir Webstudio
 homepage: https://github.com/armanlife/arman-vpn-client
 license: GPL-3.0-only

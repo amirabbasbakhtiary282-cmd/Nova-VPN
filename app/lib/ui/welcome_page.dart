@@ -7,6 +7,7 @@ import '../app_settings.dart';
 import '../core/android_core.dart';
 import '../core/core_controller.dart';
 import '../l10n/app_localizations.dart';
+import 'nova.dart';
 import 'widgets.dart';
 
 /// The first run: the user picks a language and a country, and the
@@ -71,118 +72,116 @@ class _WelcomePageState extends State<WelcomePage> {
   Widget build(BuildContext context) {
     final l = AppLocalizations.of(context);
     final theme = Theme.of(context);
-    return Scaffold(
-      body: DecoratedBox(
-        decoration: BoxDecoration(
-          gradient: LinearGradient(
-            begin: Alignment.topLeft,
-            end: Alignment.bottomRight,
-            colors: [
-              theme.colorScheme.primary.withValues(alpha: 0.14),
-              theme.scaffoldBackgroundColor,
-              Midnight.connected.withValues(alpha: 0.09),
-            ],
-          ),
-        ),
-        child: Center(
-          child: SingleChildScrollView(
-            padding: const EdgeInsets.all(24),
-            child: ConstrainedBox(
-              constraints: const BoxConstraints(maxWidth: 460),
-              child: Panel(
-                padding: EdgeInsets.all(
-                  MediaQuery.sizeOf(context).width < 400 ? 18 : 32,
+    final dark = theme.brightness == Brightness.dark;
+    final content = Center(
+      child: SingleChildScrollView(
+        padding: const EdgeInsets.all(24),
+        child: ConstrainedBox(
+          constraints: const BoxConstraints(maxWidth: 460),
+          child: Panel(
+            padding: EdgeInsets.all(
+              MediaQuery.sizeOf(context).width < 400 ? 18 : 32,
+            ),
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                const Center(child: AppLogo(size: 68)),
+                const SizedBox(height: 10),
+                Text(
+                  l.appTitle,
+                  textAlign: TextAlign.center,
+                  style: theme.textTheme.titleMedium?.copyWith(
+                    fontFamily: 'Inter',
+                    fontWeight: FontWeight.w700,
+                  ),
                 ),
-                child: Column(
-                  mainAxisSize: MainAxisSize.min,
-                  crossAxisAlignment: CrossAxisAlignment.stretch,
-                  children: [
-                    const Center(child: AppLogo(size: 68)),
-                    const SizedBox(height: 10),
-                    Text(
-                      l.appTitle,
-                      textAlign: TextAlign.center,
-                      style: theme.textTheme.titleMedium?.copyWith(
-                        fontFamily: 'Inter',
-                        fontWeight: FontWeight.w700,
-                      ),
-                    ),
-                    const SizedBox(height: 16),
-                    Text(
-                      l.welcomeTitle,
-                      textAlign: TextAlign.center,
-                      style: theme.textTheme.headlineSmall?.copyWith(
-                        fontWeight: FontWeight.w600,
-                      ),
-                    ),
-                    const SizedBox(height: 8),
-                    Text(
-                      l.welcomeBody,
-                      textAlign: TextAlign.center,
-                      style: theme.textTheme.bodyMedium?.copyWith(
-                        color: theme.colorScheme.onSurfaceVariant,
-                      ),
-                    ),
-                    const SizedBox(height: 28),
-                    DropdownButtonFormField<String>(
-                      initialValue: _language,
-                      isExpanded: true,
-                      decoration: InputDecoration(
-                        labelText: l.language,
-                        prefixIcon: const Icon(Icons.translate_rounded),
-                        border: const OutlineInputBorder(),
-                      ),
-                      onChanged: (v) => _pickLanguage(v!),
-                      items: [
-                        for (final code in AppSettings.supportedLanguages)
-                          DropdownMenuItem(
-                            value: code,
-                            child: LanguageLabel(code),
-                          ),
-                      ],
-                    ),
-                    const SizedBox(height: 16),
-                    DropdownButtonFormField<String>(
-                      key: ValueKey(_region),
-                      initialValue: _region,
-                      isExpanded: true,
-                      decoration: InputDecoration(
-                        labelText: l.region,
-                        helperText: l.routingDirectHint,
-                        helperMaxLines: 3,
-                        prefixIcon: const Icon(Icons.alt_route_rounded),
-                        border: const OutlineInputBorder(),
-                      ),
-                      onChanged: (v) => setState(() {
-                        _region = v!;
-                        _regionPicked = true;
-                      }),
-                      items: [
-                        for (final r in AppSettings.regions)
-                          DropdownMenuItem(
-                            value: r,
-                            child: Text(regionName(l, r)),
-                          ),
-                      ],
-                    ),
-                    const SizedBox(height: 28),
-                    FilledButton(
-                      // A TV starts on Start: the remote's OK goes on with
-                      // the language and the country it found.
-                      autofocus: Platform.isAndroid && AndroidCore.isTv,
-                      style: FilledButton.styleFrom(
-                        minimumSize: const Size.fromHeight(48),
-                      ),
-                      onPressed: _saving ? null : _start,
-                      child: Text(l.start),
-                    ),
+                const SizedBox(height: 16),
+                Text(
+                  l.welcomeTitle,
+                  textAlign: TextAlign.center,
+                  style: theme.textTheme.headlineSmall?.copyWith(
+                    fontWeight: FontWeight.w600,
+                  ),
+                ),
+                const SizedBox(height: 8),
+                Text(
+                  l.welcomeBody,
+                  textAlign: TextAlign.center,
+                  style: theme.textTheme.bodyMedium?.copyWith(
+                    color: theme.colorScheme.onSurfaceVariant,
+                  ),
+                ),
+                const SizedBox(height: 28),
+                DropdownButtonFormField<String>(
+                  initialValue: _language,
+                  isExpanded: true,
+                  decoration: InputDecoration(
+                    labelText: l.language,
+                    prefixIcon: const Icon(Icons.translate_rounded),
+                    border: const OutlineInputBorder(),
+                  ),
+                  onChanged: (v) => _pickLanguage(v!),
+                  items: [
+                    for (final code in AppSettings.supportedLanguages)
+                      DropdownMenuItem(value: code, child: LanguageLabel(code)),
                   ],
                 ),
-              ),
+                const SizedBox(height: 16),
+                DropdownButtonFormField<String>(
+                  key: ValueKey(_region),
+                  initialValue: _region,
+                  isExpanded: true,
+                  decoration: InputDecoration(
+                    labelText: l.region,
+                    helperText: l.routingDirectHint,
+                    helperMaxLines: 3,
+                    prefixIcon: const Icon(Icons.alt_route_rounded),
+                    border: const OutlineInputBorder(),
+                  ),
+                  onChanged: (v) => setState(() {
+                    _region = v!;
+                    _regionPicked = true;
+                  }),
+                  items: [
+                    for (final r in AppSettings.regions)
+                      DropdownMenuItem(value: r, child: Text(regionName(l, r))),
+                  ],
+                ),
+                const SizedBox(height: 28),
+                FilledButton(
+                  // A TV starts on Start: the remote's OK goes on with
+                  // the language and the country it found.
+                  autofocus: Platform.isAndroid && AndroidCore.isTv,
+                  style: FilledButton.styleFrom(
+                    minimumSize: const Size.fromHeight(48),
+                  ),
+                  onPressed: _saving ? null : _start,
+                  child: Text(l.start),
+                ),
+              ],
             ),
           ),
         ),
       ),
+    );
+    return Scaffold(
+      body: dark
+          ? NovaBackground(child: content)
+          : DecoratedBox(
+              decoration: BoxDecoration(
+                gradient: LinearGradient(
+                  begin: Alignment.topLeft,
+                  end: Alignment.bottomRight,
+                  colors: [
+                    theme.colorScheme.primary.withValues(alpha: 0.14),
+                    theme.scaffoldBackgroundColor,
+                    Midnight.connected.withValues(alpha: 0.09),
+                  ],
+                ),
+              ),
+              child: content,
+            ),
     );
   }
 }

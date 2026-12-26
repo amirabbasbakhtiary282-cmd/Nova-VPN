@@ -12,6 +12,7 @@ import '../core/core_controller.dart';
 import '../core/models.dart';
 import '../l10n/app_localizations.dart';
 import 'format.dart';
+import 'nova.dart';
 import 'browser_signin.dart';
 import 'widgets.dart';
 
@@ -581,9 +582,8 @@ class _ChoiceCard extends StatelessWidget {
   final List<Widget> children;
 
   @override
-  Widget build(BuildContext context) => Card(
-    margin: EdgeInsets.zero,
-    clipBehavior: Clip.antiAlias,
+  Widget build(BuildContext context) => GlassPanel(
+    padding: EdgeInsets.zero,
     child: Column(
       children: [
         for (var i = 0; i < children.length; i++)
@@ -644,7 +644,11 @@ class _SlideState extends State<_Slide> with SingleTickerProviderStateMixin {
       enabled: !MediaQuery.disableAnimationsOf(context),
       onMoved: _moved,
       child: ColoredBox(
-        color: theme.cardTheme.color ?? theme.colorScheme.surfaceContainerLow,
+        // Keep moving rows opaque: the glass card is translucent, but a
+        // row passing another must not show it through.
+        color: theme.brightness == Brightness.dark
+            ? NovaColors.glassNavy
+            : Colors.white,
         child: Column(
           mainAxisSize: MainAxisSize.min,
           children: [

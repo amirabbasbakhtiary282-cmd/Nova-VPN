@@ -1084,34 +1084,34 @@ class _HomePalette {
     bottom: Midnight.bottom,
     text: Colors.white,
     muted: Midnight.muted,
-    card: Color(0xE6112539),
-    cardBorder: Color(0xFF29435A),
+    card: Color(0xC7151E30),
+    cardBorder: Color(0x2965C7FF),
     idle: Midnight.idle,
     connected: Midnight.connected,
     busy: Midnight.busy,
     error: Midnight.error,
-    second: Color(0xFF3899F7),
-    third: Color(0xFF34D4C7),
-    discOff: [Color(0xFF214569), Color(0xFF0D2036)],
-    discOffEdge: Color(0x805C93BA),
+    second: Color(0xFF258BFF),
+    third: Color(0xFF9B8CFF),
+    discOff: [Color(0xFF1B2A44), Color(0xFF0B1220)],
+    discOffEdge: Color(0x5965C7FF),
   );
 
   static const day = _HomePalette(
     dark: false,
-    top: Color(0xFFEAF4FF),
-    bottom: Color(0xFFF6FAFD),
-    text: Color(0xFF112940),
-    muted: Color(0xFF4B657B),
-    card: Color(0xFCFFFFFF),
-    cardBorder: Color(0xFFD4E4F0),
-    idle: Color(0xFF1363B7),
-    connected: Color(0xFF00785F),
-    busy: Color(0xFFAA5B00),
-    error: Color(0xFFB43552),
+    top: Color(0xFFEAF2FF),
+    bottom: Color(0xFFF4F8FD),
+    text: Color(0xFF0B1B2E),
+    muted: Color(0xFF4A6076),
+    card: Color(0xD9FFFFFF),
+    cardBorder: Color(0xFFD3E3F2),
+    idle: Color(0xFF1B6FE0),
+    connected: Color(0xFF0E8F7A),
+    busy: Color(0xFFA85E00),
+    error: Color(0xFFC22E4A),
     second: Color(0xFF7AC4FA),
-    third: Color(0xFF6DE1D4),
-    discOff: [Colors.white, Color(0xFFE3F1FF)],
-    discOffEdge: Color(0x664F97CC),
+    third: Color(0xFFB9AFFF),
+    discOff: [Colors.white, Color(0xFFE6F0FF)],
+    discOffEdge: Color(0x4D258BFF),
   );
 }
 
@@ -1902,22 +1902,33 @@ class _HomeCard extends StatelessWidget {
   Widget build(BuildContext context) => DecoratedBox(
     decoration: BoxDecoration(
       borderRadius: BorderRadius.circular(20),
-      boxShadow: palette.dark
-          ? null
-          : [
-              BoxShadow(
-                color: const Color(0xFF153F62).withValues(alpha: 0.065),
-                blurRadius: 18,
-                offset: const Offset(0, 4),
-              ),
-            ],
+      // The glass sheen: a faint light from the top left, fading out.
+      gradient: LinearGradient(
+        begin: Alignment.topLeft,
+        end: Alignment.bottomRight,
+        colors: [
+          Colors.white.withValues(alpha: palette.dark ? 0.05 : 0.30),
+          Colors.white.withValues(alpha: 0),
+          Colors.black.withValues(alpha: palette.dark ? 0.12 : 0.02),
+        ],
+        stops: const [0, 0.42, 1],
+      ),
+      color: palette.card,
+      border: Border.all(color: palette.cardBorder),
+      boxShadow: [
+        BoxShadow(
+          color: (palette.dark
+                  ? Colors.black
+                  : const Color(0xFF153F62))
+              .withValues(alpha: palette.dark ? 0.30 : 0.065),
+          blurRadius: palette.dark ? 24 : 18,
+          offset: const Offset(0, 4),
+        ),
+      ],
     ),
     child: Material(
-      color: palette.card,
-      shape: RoundedRectangleBorder(
-        borderRadius: BorderRadius.circular(20),
-        side: BorderSide(color: palette.cardBorder),
-      ),
+      type: MaterialType.transparency,
+      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(20)),
       clipBehavior: Clip.antiAlias,
       child: InkWell(
         onTap: onTap,
@@ -2151,7 +2162,13 @@ class _PowerOrb extends StatelessWidget {
                           )!,
                           accent,
                         ]
-                      : p.discOff,
+                      // The off disc is glass: a sheen over the navy.
+                      : [
+                          Color.lerp(p.discOff[0], Colors.white, 0.14)!,
+                          p.discOff[0],
+                          p.discOff[1],
+                        ],
+                  stops: on ? null : const [0, 0.45, 1],
                 ),
                 border: Border.all(
                   color: on
@@ -2165,7 +2182,7 @@ class _PowerOrb extends StatelessWidget {
                         ? accent.withValues(alpha: 0.5)
                         : (p.dark ? Colors.black : const Color(0xFF153F62))
                               .withValues(alpha: p.dark ? 0.45 : 0.14),
-                    blurRadius: on ? 30 : 22,
+                    blurRadius: on ? 36 : 22,
                     offset: const Offset(0, 5),
                   ),
                 ],

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">amir webstudio vpn</string>
+    <string name="app_name">NOVA VPN</string>
     <string name="notification_channel">VPN</string>
     <string name="notification_connecting">Connecting…</string>
     <string name="notification_no_network">No internet connection</string>

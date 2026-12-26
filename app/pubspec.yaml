@@ -30,7 +30,7 @@ flutter:
   generate: true
 
   assets:
-    # The launcher mark beside the app's name (tool/app_icons.py).
+    # NOVA VPN's supplied launcher mark beside the app's name.
     - assets/logo.png
     - assets/tray/
     # Country flags from flag-icons (MIT, assets/flags/LICENSE), the same
