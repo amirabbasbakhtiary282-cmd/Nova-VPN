@@ -113,20 +113,20 @@ class GlassPanel extends StatelessWidget {
     );
     final borderRadius = BorderRadius.circular(radius);
     // Always provide a Material ancestor: rows inside a card use ListTile
-    // and InkWell, even when the card itself is not tappable. Clip only the
-    // content, rather than the outer Material, so the glass shadow remains
-    // visible beyond the rounded corners.
-    return Material(
-      type: MaterialType.transparency,
-      shape: RoundedRectangleBorder(borderRadius: borderRadius),
-      child: DecoratedBox(
-        decoration: novaGlassDecoration(
-          theme.colorScheme,
-          dark: dark,
-          radius: radius,
-        ),
-        child: ClipRRect(
-          borderRadius: borderRadius,
+    // and InkWell, even when the card itself is not tappable. Keep the
+    // Material inside the clip so ink remains visible, while the outer
+    // decoration retains the glass shadow beyond the rounded corners.
+    return DecoratedBox(
+      decoration: novaGlassDecoration(
+        theme.colorScheme,
+        dark: dark,
+        radius: radius,
+      ),
+      child: ClipRRect(
+        borderRadius: borderRadius,
+        child: Material(
+          type: MaterialType.transparency,
+          shape: RoundedRectangleBorder(borderRadius: borderRadius),
           child: onTap == null
               ? content
               : InkWell(onTap: onTap, child: content),
